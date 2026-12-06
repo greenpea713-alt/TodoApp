@@ -32,8 +32,20 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Schibsted G
 </style>
 <header class="top">
 <h1>영어 발표·IRA·논문 공부 노트<span class="meta">업데이트 2026-12-06</span></h1>
-<div class="tabs" role="tablist"><button data-tab="notes">영어 발표 연습 노트</button><button data-tab="research">IRA 리서치 메모</button><button data-tab="p1">논문1 정책금융 추가성</button><button data-tab="p2">논문2 태양광·BESS 수익계약</button><button data-tab="p3">논문3 석사논문</button></div>
+<div class="tabs" role="tablist"><button data-tab="notes">영어 발표 연습 노트</button><button data-tab="research">IRA 리서치 메모</button><button data-tab="p1">논문1 정책금융 추가성</button><button data-tab="p2">논문2 데이터센터 계약</button><button data-tab="p3">논문3 석사논문</button></div>
 </header>
+<style>
+.new{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid #c0392b;color:#c0392b;font-size:12px;font-weight:600;border-radius:3px;vertical-align:middle}
+.upd{color:#c0392b}
+.ms{border-left:3px solid #c0392b;padding-left:18px;margin:0 0 48px}
+.ms h3{font-size:1.15em;margin-top:2em;scroll-margin-top:120px}
+.ms h4{font-size:1.02em;margin-top:1.4em}
+.ms table{font-size:14px}
+.ms .eq{overflow-x:auto;margin:12px 0}
+.toc a.sub{padding-left:14px;font-size:13px;opacity:.85}
+.toc a.msl{font-weight:600;color:#c0392b}
+</style>
+
 
 <style>
 .wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 80px}
@@ -89,7 +101,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 @media(max-width:600px){.design td:first-child{width:auto;white-space:normal}}
 </style>
 <main class="wrap">
-<aside><nav class="toc" data-tab="notes"><a href="#" data-go="use">사용법</a><a href="#" data-go="t1">강의 대본 1</a><a href="#" data-go="t2">강의 대본 2</a><a href="#" data-go="t3">강의 대본 3</a><a href="#" data-go="t4">강의 대본 4</a><a href="#" data-go="sum-obbba">정리</a><a href="#" data-go="devices">발표 연결 장치 13가지</a><a href="#" data-go="s1">연습 스크립트 1</a><a href="#" data-go="s2">연습 스크립트 2</a><a href="#" data-go="s3">연습 스크립트 3</a><a href="#" data-go="s4">연습 스크립트 4</a><a href="#" data-go="tone">협력국·MDB 앞에서는 톤 조절이 필요하다</a></nav><nav class="toc" data-tab="research"><a href="#" data-go="r-sum">요지</a><a href="#" data-go="r-prov">IRA 속 산업정책·노동 조항</a><a href="#" data-go="r-left">진보 진영의 논리</a><a href="#" data-go="r-crit">비판과 반론</a><a href="#" data-go="r-obbba">OBBBA(2025.7.4) 이후 남은 것과 사라진 것</a><a href="#" data-go="r-evid">실증 근거</a><a href="#" data-go="r-paper">내 논문과 연결할 지점</a><a href="#" data-go="r-src">출처</a></nav><nav class="toc" data-tab="p1"><a href="#" data-go="p1-0">논문1 한눈에</a><span class="grp">미국</span><a href="#" data-go="p1-1">1. Kabir 외</a><a href="#" data-go="p1-2">2. Bistline·Watten</a><a href="#" data-go="p1-3">3. Balkir</a><a href="#" data-go="p1-4">4. Bistline 외</a><a href="#" data-go="p1-5">5. Aldy</a><a href="#" data-go="p1-6">6. Modo Energy</a><a href="#" data-go="p1-7">7. Lala</a><span class="grp">유럽·국제기구</span><a href="#" data-go="p1-8">8. Waidelich·Krug·Steffen</a><a href="#" data-go="p1-9">9. Waidelich·Steffen</a><a href="#" data-go="p1-10">10. Geddes 외</a><a href="#" data-go="p1-11">11. Egli 외</a><a href="#" data-go="p1-12">12. Felbermayr·Yalcin</a><a href="#" data-go="p1-13">13. Gabor</a><a href="#" data-go="p1-14">14. Broccolini 외</a><span class="grp">일본</span><a href="#" data-go="p1-15">15. 植杉·内田·水杉</a><a href="#" data-go="p1-16">16. 宮川 외</a><a href="#" data-go="p1-17">17. 村上義昭</a><span class="grp">한국</span><a href="#" data-go="p1-18">18. 김현욱</a><a href="#" data-go="p1-19">19. 이장욱</a><a href="#" data-go="p1-20">20. 송정석 외</a></nav><nav class="toc" data-tab="p2"><a href="#" data-go="p2-0">논문2 한눈에</a><span class="grp">미국</span><a href="#" data-go="p2-1">1. Shehabi 외</a><a href="#" data-go="p2-2">2. Kay·Reaser·Taylor</a><a href="#" data-go="p2-3">3. Wiser(LBNL)</a><a href="#" data-go="p2-4">4. Kobus 외</a><a href="#" data-go="p2-5">5. Ricks·Jenkins</a><a href="#" data-go="p2-6">6. Modo Energy</a><a href="#" data-go="p2-7">7. LevelTen</a><span class="grp">유럽</span><a href="#" data-go="p2-8">8. Gohdes·Simshauser</a><a href="#" data-go="p2-9">9. Simshauser</a><a href="#" data-go="p2-10">10. Riepin·Brown</a><a href="#" data-go="p2-11">11. Riepin·Brown·Zavala</a><a href="#" data-go="p2-12">12. Landy 외</a><a href="#" data-go="p2-13">13. Mili·Côté</a><a href="#" data-go="p2-14">14. Qorbanian 외</a><span class="grp">일본</span><a href="#" data-go="p2-15">15. 自然エネルギー財団</a><a href="#" data-go="p2-16">16. 資源エネルギー庁</a><a href="#" data-go="p2-17">17. KPMG FAS</a><span class="grp">한국</span><a href="#" data-go="p2-18">18. 윤여창(KDI)</a><a href="#" data-go="p2-19">19. 기후솔루션</a><a href="#" data-go="p2-20">20. POSRI</a></nav><nav class="toc" data-tab="p3"><a href="#" data-go="p3-0">논문3 한눈에</a><span class="grp">미국</span><a href="#" data-go="p3-1">1. Juhász</a><a href="#" data-go="p3-2">2. Liu·Liu·Makarin·Wen</a><a href="#" data-go="p3-3">3. Crosignani 외</a><a href="#" data-go="p3-4">4. Callaway·Sant'Anna</a><a href="#" data-go="p3-5">5. Rambachan·Roth</a><span class="grp">유럽</span><a href="#" data-go="p3-6">6. Egorov 외</a><a href="#" data-go="p3-7">7. Lukyanova·Zeynalov</a><span class="grp">일본</span><a href="#" data-go="p3-8">8. 牧岡·張</a><a href="#" data-go="p3-9">9. 白·早川·朴</a><a href="#" data-go="p3-10">10. Jeong(慶應)</a><span class="grp">한국</span><a href="#" data-go="p3-11">11. 고려대 석사논문</a><a href="#" data-go="p3-12">12. 문현린·김지영</a><a href="#" data-go="p3-13">13. 구민교</a><a href="#" data-go="p3-14">14. 한국생산관리학회지</a><a href="#" data-go="p3-15">15. KAIST 석사논문</a></nav></aside>
+<aside><nav class="toc" data-tab="notes"><a href="#" data-go="use">사용법</a><a href="#" data-go="t1">강의 대본 1</a><a href="#" data-go="t2">강의 대본 2</a><a href="#" data-go="t3">강의 대본 3</a><a href="#" data-go="t4">강의 대본 4</a><a href="#" data-go="sum-obbba">정리</a><a href="#" data-go="devices">발표 연결 장치 13가지</a><a href="#" data-go="s1">연습 스크립트 1</a><a href="#" data-go="s2">연습 스크립트 2</a><a href="#" data-go="s3">연습 스크립트 3</a><a href="#" data-go="s4">연습 스크립트 4</a><a href="#" data-go="tone">협력국·MDB 앞에서는 톤 조절이 필요하다</a></nav><nav class="toc" data-tab="research"><a href="#" data-go="r-sum">요지</a><a href="#" data-go="r-prov">IRA 속 산업정책·노동 조항</a><a href="#" data-go="r-left">진보 진영의 논리</a><a href="#" data-go="r-crit">비판과 반론</a><a href="#" data-go="r-obbba">OBBBA(2025.7.4) 이후 남은 것과 사라진 것</a><a href="#" data-go="r-evid">실증 근거</a><a href="#" data-go="r-paper">내 논문과 연결할 지점</a><a href="#" data-go="r-src">출처</a></nav><nav class="toc" data-tab="p1"><a href="#" data-go="p1-ms" class="msl">원고 v5 전문</a><a href="#" data-go="p1-ms1" class="sub">초록</a><a href="#" data-go="p1-ms2" class="sub">1. 서론</a><a href="#" data-go="p1-ms3" class="sub">2. 제도적 배경</a><a href="#" data-go="p1-ms4" class="sub">3. 분석틀: 대출 규모와 추가성</a><a href="#" data-go="p1-ms5" class="sub">4. 모형과 가정</a><a href="#" data-go="p1-ms6" class="sub">5. 결과</a><a href="#" data-go="p1-ms7" class="sub">6. 실증 설계</a><a href="#" data-go="p1-ms8" class="sub">7. 논의</a><a href="#" data-go="p1-ms9" class="sub">8. 결론</a><a href="#" data-go="p1-ms10" class="sub">참고문헌</a><a href="#" data-go="p1-ms11" class="sub">부록 A. 모형 수식</a><a href="#" data-go="p1-ms12" class="sub">부록 B. 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p1-0">논문1 한눈에</a><span class="grp">미국</span><a href="#" data-go="p1-1">1. Kabir 외</a><a href="#" data-go="p1-2">2. Bistline·Watten</a><a href="#" data-go="p1-3">3. Balkir</a><a href="#" data-go="p1-4">4. Bistline 외</a><a href="#" data-go="p1-5">5. Aldy</a><a href="#" data-go="p1-6">6. Modo Energy</a><a href="#" data-go="p1-7">7. Lala</a><span class="grp">유럽·국제기구</span><a href="#" data-go="p1-8">8. Waidelich·Krug·Steffen</a><a href="#" data-go="p1-9">9. Waidelich·Steffen</a><a href="#" data-go="p1-10">10. Geddes 외</a><a href="#" data-go="p1-11">11. Egli 외</a><a href="#" data-go="p1-12">12. Felbermayr·Yalcin</a><a href="#" data-go="p1-13">13. Gabor</a><a href="#" data-go="p1-14">14. Broccolini 외</a><span class="grp">일본</span><a href="#" data-go="p1-15">15. 植杉·内田·水杉</a><a href="#" data-go="p1-16">16. 宮川 외</a><a href="#" data-go="p1-17">17. 村上義昭</a><span class="grp">한국</span><a href="#" data-go="p1-18">18. 김현욱</a><a href="#" data-go="p1-19">19. 이장욱</a><a href="#" data-go="p1-20">20. 송정석 외</a></nav><nav class="toc" data-tab="p2"><a href="#" data-go="p2-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p2-ms1" class="sub">초록</a><a href="#" data-go="p2-ms2" class="sub">1. 서론</a><a href="#" data-go="p2-ms3" class="sub">2. 배경</a><a href="#" data-go="p2-ms4" class="sub">3. 모형과 가정</a><a href="#" data-go="p2-ms5" class="sub">4. 결과</a><a href="#" data-go="p2-ms6" class="sub">5. 실증 설계: PJM 용량가격 충격</a><a href="#" data-go="p2-ms7" class="sub">6. 논의와 결론</a><a href="#" data-go="p2-ms8" class="sub">참고문헌</a><a href="#" data-go="p2-ms9" class="sub">부록. 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p2-0">논문2 한눈에</a><span class="grp">미국</span><a href="#" data-go="p2-1">1. Shehabi 외</a><a href="#" data-go="p2-2">2. Kay·Reaser·Taylor</a><a href="#" data-go="p2-3">3. Wiser(LBNL)</a><a href="#" data-go="p2-4">4. Kobus 외</a><a href="#" data-go="p2-5">5. Ricks·Jenkins</a><a href="#" data-go="p2-6">6. Modo Energy</a><a href="#" data-go="p2-7">7. LevelTen</a><span class="grp">유럽</span><a href="#" data-go="p2-8">8. Gohdes·Simshauser</a><a href="#" data-go="p2-9">9. Simshauser</a><a href="#" data-go="p2-10">10. Riepin·Brown</a><a href="#" data-go="p2-11">11. Riepin·Brown·Zavala</a><a href="#" data-go="p2-12">12. Landy 외</a><a href="#" data-go="p2-13">13. Mili·Côté</a><a href="#" data-go="p2-14">14. Qorbanian 외</a><span class="grp">일본</span><a href="#" data-go="p2-15">15. 自然エネルギー財団</a><a href="#" data-go="p2-16">16. 資源エネルギー庁</a><a href="#" data-go="p2-17">17. KPMG FAS</a><span class="grp">한국</span><a href="#" data-go="p2-18">18. 윤여창(KDI)</a><a href="#" data-go="p2-19">19. 기후솔루션</a><a href="#" data-go="p2-20">20. POSRI</a></nav><nav class="toc" data-tab="p3"><a href="#" data-go="p3-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p3-ms1" class="sub">초록</a><a href="#" data-go="p3-ms2" class="sub">1. 서론</a><a href="#" data-go="p3-ms3" class="sub">2. 제도적 배경</a><a href="#" data-go="p3-ms4" class="sub">3. 선행연구와 가설</a><a href="#" data-go="p3-ms5" class="sub">4. 자료</a><a href="#" data-go="p3-ms6" class="sub">5. 실증 전략</a><a href="#" data-go="p3-ms7" class="sub">6. 코드 점검과 해석 계획</a><a href="#" data-go="p3-ms8" class="sub">7. 일정과 자료 요청</a><a href="#" data-go="p3-ms9" class="sub">참고문헌</a><a href="#" data-go="p3-ms10" class="sub">부록. 분석 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p3-0">논문3 한눈에</a><span class="grp">미국</span><a href="#" data-go="p3-1">1. Juhász</a><a href="#" data-go="p3-2">2. Liu·Liu·Makarin·Wen</a><a href="#" data-go="p3-3">3. Crosignani 외</a><a href="#" data-go="p3-4">4. Callaway·Sant'Anna</a><a href="#" data-go="p3-5">5. Rambachan·Roth</a><span class="grp">유럽</span><a href="#" data-go="p3-6">6. Egorov 외</a><a href="#" data-go="p3-7">7. Lukyanova·Zeynalov</a><span class="grp">일본</span><a href="#" data-go="p3-8">8. 牧岡·張</a><a href="#" data-go="p3-9">9. 白·早川·朴</a><a href="#" data-go="p3-10">10. Jeong(慶應)</a><span class="grp">한국</span><a href="#" data-go="p3-11">11. 고려대 석사논문</a><a href="#" data-go="p3-12">12. 문현린·김지영</a><a href="#" data-go="p3-13">13. 구민교</a><a href="#" data-go="p3-14">14. 한국생산관리학회지</a><a href="#" data-go="p3-15">15. KAIST 석사논문</a></nav></aside>
 <div><div class="mob" id="mob"></div><article class="pane" data-tab="notes"><h2 id="use">사용법</h2>
 <p>목표는 짧은 문장을 연결 장치로 이어 발표자처럼 길게 말하는 것이다. 강의 대본에서 장치를 익히고, 내 업무(KSP·EIPP·정산·인건비) 스크립트로 소리 내 연습한다.</p>
 <ol>
@@ -1091,7 +1103,379 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <li><a href="https://www.whitecase.com/insight-alert/amendments-to-ira-tax-credits-congressional-budget-bill-july-6">White &amp; Case, OBBBA 개정 정리</a></li>
 <li><a href="https://seia.org/wp-content/uploads/2025/07/OBBB-fact-sheet_july-2025.pdf">SEIA, OBBB 팩트시트</a></li>
 </ul>
-<p>대부분 검색 결과 요약으로 정리했고 원문 페이지를 열어 확인한 것은 White &amp; Case다. 논문에 인용하기 전에 원문을 다시 확인해야 한다.</p></article><article class="pane" data-tab="p1"><h2 id="p1-0">논문1 한눈에 — 정책금융은 언제 추가적인가</h2>
+<p>대부분 검색 결과 요약으로 정리했고 원문 페이지를 열어 확인한 것은 White &amp; Case다. 논문에 인용하기 전에 원문을 다시 확인해야 한다.</p></article><article class="pane" data-tab="p1"><h2 id="p1-ms">원고 v5 전문 — 정책금융은 언제 추가적인가: 공급망 규칙 아래의 대출 규모와 최소 지원 — 미국 ESS 사례 <span class="new">2026-12-06 추가</span></h2>
+<p class="src">When Is Policy Finance Additional? Debt Sizing and Minimum Support under Supply-Chain Rules for U.S. Energy Storage<br>REPF·대학원 폴더의 Claude 문서와 같은 내용이다(선행연구 브리핑·집필메모 탭은 문서에만 있다). [확인 필요] 표시는 원문 확인 전 항목이다.</p>
+<div class="ms"><h3 id="p1-ms1">초록</h3>
+<p>정책금융이 추가적이라는 것은 그 돈이 없었다면 사업이 지어지지 않았다는 뜻이다. 이 글은 미국이 2025년 감세법(OBBBA)으로 에너지저장장치(ESS) 세액공제에 붙인 금지외국법인(PFE) 규칙이 이 조건을 언제 만족시키는지 묻는다. 규칙을 지키려면 중국산보다 비싼 동맹국 배터리를 써야 하고, 그 웃돈은 사업이 빌릴 수 있는 돈을 줄인다.</p>
+<p>100MW/400MWh 사업의 프로젝트 파이낸스 모형에서 대출 규모를 최저 DSCR 1.3배로 정하고, 웃돈별로 투자자 목표수익률(지분 IRR 12%)을 넘는지 계산했다. 웃돈이 총사업비의 29% 아래이면 상업 대출(금리 7%, 만기 15년)만으로 사업이 서므로 정책금융은 추가적이지 않다. 29~51% 구간에서는 정책금융(금리 5%, 만기 18년)이 있어야만 사업이 서고, 51%를 넘으면 정책금융으로도 서지 않는다. 업계 원가로 추정한 미국산 배터리의 웃돈 32~40%는 추가성 구간의 아래쪽에 있다.</p>
+<p>같은 구간 안에서도 필요한 지원은 웃돈에 따라 크게 다르다. 웃돈 32%에서는 금리를 낮출 필요 없이 만기만 18년으로 늘리면 되지만, 고정 조건의 정책금융은 사업 하나에 약 1,100만 달러의 금리 혜택을 준다. 웃돈 40%에서 필요한 최소 혜택은 약 420만 달러인데 고정 조건은 약 1,170만 달러를 준다. 정책금융의 조건을 웃돈에 연동하면 같은 사업을 더 적은 지원으로 지을 수 있다.</p>
+<p>키워드: 정책금융, 추가성, 프로젝트 파이낸스, 대출 규모, 에너지저장장치, 공급망 규칙, 수출신용</p>
+<p>Abstract. Policy finance is additional when the project would not have been financed without it. I ask when the U.S. prohibited-foreign-entity (PFE) rules for energy-storage tax credits, introduced by the 2025 One Big Beautiful Bill Act, create such cases. Complying projects must buy allied batteries at a premium over Chinese supply, and the premium cuts the debt a project can raise. In a project-finance model of a 100 MW/400 MWh project with debt sized to a 1.3x minimum DSCR, commercial debt alone meets a 12% equity hurdle when the premium is below 29% of capital cost; between 29% and 51%, only concessional debt (5%, 18 years) makes the project viable; above 51%, neither does. Industry cost data put the premium for U.S.-made systems at 32–40%, inside the additional range. Fixed-term concessional loans over-provide support: at a 40% premium the minimum required interest benefit is about $4.2 million, against about $11.7 million under fixed terms. Indexing concessional terms to the premium would finance the same projects at lower cost.</p>
+<h3 id="p1-ms2">1. 서론</h3>
+<p>2026년부터 미국에서 착공하는 ESS 사업은 장비 비용의 55% 이상을 중국계가 아닌 공급자에게서 사야 투자세액공제(ITC)를 받는다. 이 비율은 해마다 5%포인트씩 올라 2030년 착공분부터 75%가 된다. 업계 조사에 따르면 미국산 배터리 시스템은 kWh당 약 215달러로 중국산(약 115달러)보다 100달러가량 비싸고, 북미에서 분명히 비중국계인 ESS 배터리 공장 7곳은 모두 한국 기업이 소유하거나 지분을 가진다(Modo Energy, 2026). 규칙을 지키는 사업은 비싼 배터리를 사야 하고, 그 웃돈의 일부를 한국 정책금융이 메우게 된다.</p>
+<p>이 글의 질문은 그 정책금융이 언제 추가적인가이다. 여기서 추가적이라는 말은 정책금융이 없었다면 사업이 투자자의 목표 수익률을 넘지 못하거나 은행 대출 기준을 통과하지 못했다는 뜻이다. 정책금융이 없어도 지어졌을 사업에 들어간 저리 대출은 사업주에게 이전된 이익일 뿐 새 투자를 만들지 않는다. 보조금 문헌은 이런 지원을 '한계 밖(inframarginal)' 지원이라 부른다.</p>
+<p>답을 얻으려고 100MW/400MWh ESS 사업 하나의 PF 모형을 만들었다. v4는 부채비율을 60%로 고정했지만, 실제 PF에서는 은행이 현금흐름으로 빌려줄 수 있는 돈의 상한을 정한다. 그래서 이 판에서는 대출 규모를 '최저 DSCR 1.3배'와 '부채비율 60%' 중 작은 쪽으로 정했다. 그다음 동맹국 배터리의 웃돈을 0%에서 60%까지 바꾸며 상업 대출과 정책금융 각각에서 지분 IRR이 12%를 넘는지 계산했다.</p>
+<p>결과는 세 구간으로 나뉜다. 웃돈이 29% 아래면 상업 대출만으로 사업이 서고, 정책금융은 추가적이지 않다. 29~51%에서는 정책금융이 있어야만 사업이 서므로 추가적이다. 51%를 넘으면 정책금융으로도 서지 않는다. 미국산 배터리의 웃돈은 업계 원가로 32~40%로 추정되므로 추가성 구간의 아래쪽에 있다. 이 구간 안에서도 필요한 지원은 웃돈에 따라 0에서 1,150만 달러까지 달라지는데, 고정 조건의 정책금융은 웃돈과 무관하게 약 1,100만~1,240만 달러를 준다. 웃돈 40%에서는 필요한 최소 혜택이 약 420만 달러인데 고정 조건은 약 1,170만 달러를 줘서, 혜택의 64%가 사업을 짓는 데 필요하지 않은 몫이다.</p>
+<p>이 글의 기여는 세 가지다. 첫째, 공공 대출의 추가성을 이론으로 다룬 Waidelich, Krug and Steffen(2025)은 은행의 학습 파급으로 대출이 부족해지는 경우를 본다. 이 글은 정부 규칙이 만든 원가 상승으로 대출 가능 규모가 줄어드는 경우를 보고, 추가성이 성립하는 웃돈 구간을 숫자로 낸다. 둘째, 수출신용기관의 실제 효과를 보인 Kabir et al.(2025)은 수출 기업 쪽을 보았다. 이 글은 동맹국 정책금융이 상대국 안의 사업에 대는 PF를 본다. 셋째, IRA 보조금의 한계 밖 몫을 추정한 Bistline and Watten(2025)과 에너지 커뮤니티 보너스의 지역 효과를 본 Balkir(2026)가 세액공제를 보았다면, 이 글은 같은 개념을 정책금융의 대출 조건에 적용해 '최소 지원'과 '초과 지원'을 계산한다.</p>
+<p>2절은 제도를, 3절은 분석틀을, 4절은 모형을, 5절은 결과를, 6절은 결과를 자료로 확인할 실증 설계를, 7절은 정책 함의를 다룬다.</p>
+<h3 id="p1-ms3">2. 제도적 배경</h3>
+<h4>2.1 IRA와 OBBBA: 공제는 남기고 조건을 붙였다</h4>
+<p>2022년 인플레이션감축법(IRA)은 독립형 ESS에 처음으로 투자세액공제를 줬다. 표준임금·도제 요건을 채우면 사업비의 30%를 세금에서 빼 주고, 국산 자재와 에너지 커뮤니티 보너스가 붙으면 최대 50%까지 오른다. 2025년 7월 4일 제정된 OBBBA는 풍력·태양광 공제를 앞당겨 끝냈지만, ESS 공제는 2033년 착공분까지 100% 유지했다. 대신 중국 등 우려국과 관련된 기업, 곧 금지외국법인(PFE)에 대한 두 가지 제한을 붙였다.</p>
+<p>첫째, 납세자 자신이 PFE이면 공제를 받지 못한다. 둘째, 2026년 이후 착공하는 사업은 장비·부품 비용 가운데 PFE가 아닌 곳에서 산 비중이 기준을 넘어야 한다. ESS의 기준은 2026년 55%, 2027년 60%, 2028년 65%, 2029년 70%, 2030년 이후 75%다. 공제는 기준을 넘으면 전부, 못 넘으면 전혀 받지 못한다.</p>
+<h4>2.2 셀 하나가 기준을 가른다</h4>
+<p>셀은 ESS 장비 비용의 약 52%다(Modo Energy, 2026). 그래서 중국계 셀을 쓰는 사업은 다른 부품을 모두 비중국산으로 바꿔도 2027년 기준(60%)을 맞추기 어렵다. 결국 셀을 비중국계 공급자에게서 사야 하고, 2026년 말 기준 북미에서 분명히 비중국계인 ESS 배터리 공장 7곳은 모두 한국 기업이 소유하거나 지분을 가진다. 미국산 배터리 시스템은 kWh당 약 215달러, 중국산은 약 115달러(미국 관세 전)이고, 4시간형 사업의 총사업비 중앙값은 kWh당 약 309달러로 조사됐다. 장비 차이 100달러를 총사업비에 대면 웃돈은 32%(309달러 기준)에서 40%(250달러 기준) 사이다.</p>
+<h4>2.3 정책금융이 들어올 자리</h4>
+<p>공제는 사업이 지어진 뒤에 들어오지만, 대출은 지어지기 전에 정해진다. 은행은 사업의 현금흐름이 원리금을 일정 배수 이상 감당할 때만 빌려준다. 이 배수가 DSCR(원리금상환비율)이고, 계약 수입이 있는 ESS 사업에서는 보통 최저 1.3배 안팎을 요구한다. 웃돈은 총사업비를 늘리지만 현금흐름은 그대로이므로, 은행이 빌려줄 수 있는 금액은 그대로이고 모자라는 돈은 지분으로 채워야 한다. 지분이 늘면 지분 수익률이 떨어진다. 수출신용기관은 OECD 공적수출신용협약 안에서 상업 은행보다 낮은 금리와 긴 만기를 줄 수 있고, 2023년 개정으로 에너지저장 사업은 기후변화 부문 특례에 들어가 상환기간을 최대 22년까지 줄 수 있게 됐다(Mayer Brown, 2023 [확인 필요]). 이 금리 차와 만기 차가 이 글이 계산하는 정책금융의 혜택이다.</p>
+<h3 id="p1-ms4">3. 분석틀: 대출 규모와 추가성</h3>
+<h4>3.1 대출 규모는 현금흐름이 정한다</h4>
+<p>프로젝트 파이낸스에서 은행은 사업 전체 가치가 아니라 매년 들어오는 현금흐름을 보고 빌려준다. 매년 원리금 상환 전 현금흐름(CFADS)을 그해 원리금으로 나눈 값이 DSCR이고, 은행은 대출 기간 중 가장 낮은 해의 DSCR이 목표 배수(이 글에서는 1.3배) 이상이 되도록 대출액을 정한다. 원리금 균등상환이면 최대 대출액은 다음과 같다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>D</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mi>min</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mfrac><mrow><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi>t</mi><mo>≤</mo><mi>n</mi></mrow></munder><mi>C</mi><mi>F</mi><mi>A</mi><mi>D</mi><msub><mi>S</mi><mi>t</mi></msub></mrow><mrow><mi>D</mi><mi>S</mi><mi>C</mi><msup><mi>R</mi><mo lspace="0em" rspace="0em">∗</mo></msup></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mi>n</mi></mrow></msup></mrow><mi>r</mi></mfrac><mo separator="true">,</mo><mtext>  </mtext><mover accent="true"><mi>g</mi><mo>ˉ</mo></mover><mtext> </mtext><mi>K</mi><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{max} = \min\left( \frac{\min_{t \le n} CFADS_t}{DSCR^{*}} \cdot \frac{1-(1+r)^{-n}}{r},\; \bar{g}\,K \right)</annotation></semantics></math></span></div>
+<p>여기서 r은 금리, n은 만기, K는 총사업비, ḡ는 은행이 허용하는 부채비율 상한(60%)이다. 이 식에서 두 가지가 나온다. 웃돈은 K를 키우지만 CFADS는 바꾸지 않으므로, 웃돈이 커지면 어느 지점부터 대출액이 더 늘지 않고 늘어난 비용을 지분이 모두 진다. 정책금융은 r을 낮추고 n을 늘려 같은 CFADS로 더 많이 빌리게 한다.</p>
+<h4>3.2 추가성의 정의</h4>
+<p>정책금융이 추가적이라는 것은 상업 대출 조건에서는 사업이 서지 않고 정책금융 조건에서는 선다는 뜻이다. 사업이 선다는 것은 대출액을 위 식으로 정했을 때 지분 IRR이 투자자 목표(12%) 이상이라는 뜻이다. 웃돈 π에 대해 상업 대출로 사업이 서는 마지막 웃돈을 π<sub>c</sub>, 정책금융으로 서는 마지막 웃돈을 π<sub>p</sub>라 하면 세 구간이 생긴다.</p>
+<table>
+<thead>
+<tr>
+<th>구간</th>
+<th>웃돈</th>
+<th>상업 대출로</th>
+<th>정책금융으로</th>
+<th>정책금융의 성격</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>π &lt; π<sub>c</sub></td>
+<td>선다</td>
+<td>선다</td>
+<td>한계 밖(추가적이지 않음)</td>
+</tr>
+<tr>
+<td>II</td>
+<td>π<sub>c</sub> ≤ π &lt; π<sub>p</sub></td>
+<td>서지 않는다</td>
+<td>선다</td>
+<td>추가적</td>
+</tr>
+<tr>
+<td>III</td>
+<td>π ≥ π<sub>p</sub></td>
+<td>서지 않는다</td>
+<td>서지 않는다</td>
+<td>효과 없음</td>
+</tr>
+</tbody>
+</table>
+<h4>3.3 최소 지원과 초과 지원</h4>
+<p>구간 II 안에서도 필요한 지원의 크기는 웃돈마다 다르다. 이 글은 만기를 18년으로 두고 지분 IRR이 정확히 12%가 되는 가장 높은 금리를 찾아, 그 금리로 빌려줄 때의 혜택을 '최소 지원'이라 부른다. 혜택은 정책 대출의 원리금을 상업 금리(7%)로 할인한 현재가치와 대출액의 차이로 잰다. 고정 조건(5%, 18년) 정책금융의 혜택에서 최소 지원을 뺀 것이 '초과 지원'이다. 초과 지원은 정책금융기관의 손실이 아니라 사업주에게 넘어간 이익이다. 정책금융기관은 조달금리가 낮아 상업 금리보다 싸게 빌려주고도 이익을 낼 수 있기 때문이다.</p>
+<h3 id="p1-ms5">4. 모형과 가정</h3>
+<p>모형은 미국 안에 짓는 독립형 4시간 ESS 사업 하나다. 수입은 20년 고정 톨링 계약에서 나오고, 비용은 총사업비와 운영비뿐이다. 표 1의 값은 v4와 같다. 같게 둔 이유는 v4의 숫자를 재현해 모형이 맞는지 확인하고, 바뀐 결과가 가정이 아니라 대출 규모 결정 방식에서 왔음을 보이기 위해서다.</p>
+<p>표 1. 모형 가정</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설비 규모</td>
+<td>100MW / 400MWh</td>
+<td>4시간형</td>
+</tr>
+<tr>
+<td>총사업비(중국산)</td>
+<td>kWh당 250달러, 1억 달러</td>
+<td>동맹국산은 ×(1+π)</td>
+</tr>
+<tr>
+<td>수입</td>
+<td>톨링 kW당 월 10달러, 연 1,200만 달러</td>
+<td>20년 고정</td>
+</tr>
+<tr>
+<td>운영비</td>
+<td>kW당 연 15달러, 연 2% 상승</td>
+<td></td>
+</tr>
+<tr>
+<td>투자세액공제</td>
+<td>총사업비의 30%</td>
+<td>1년차 현금으로 단순화</td>
+</tr>
+<tr>
+<td>대출 규모</td>
+<td>최저 DSCR 1.3배와 부채비율 60% 중 작은 쪽</td>
+<td>v4는 60% 고정</td>
+</tr>
+<tr>
+<td>상업 대출</td>
+<td>금리 7%, 만기 15년</td>
+<td>원리금 균등상환</td>
+</tr>
+<tr>
+<td>정책금융</td>
+<td>금리 5%, 만기 18년</td>
+<td>OECD 협약 범위 안의 조건</td>
+</tr>
+<tr>
+<td>투자자 목표수익률</td>
+<td>지분 IRR 12%</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>수치는 설명을 위한 가정이며 특정 사업의 자료가 아니다. 계산은 모두 부록 B의 코드로 재현할 수 있다. v4의 네 시나리오(제재 전 지분 IRR 24.5%, 중국산·공제 없음 9.2%, 한국산·상업 대출 16.1%, 한국산·정책금융 22.5%)는 같은 코드로 소수점 첫째 자리까지 그대로 재현됐다.</p>
+<h3 id="p1-ms6">5. 결과</h3>
+<h4>5.1 부채비율을 고정하면 경계가 달라진다</h4>
+<p>v4처럼 부채비율을 60%로 고정하면 상업 대출로 사업이 서는 마지막 웃돈은 32.5%, 정책금융으로 서는 마지막 웃돈은 52.6%다. 그러나 이 계산에서는 웃돈이 커질수록 대출도 같이 커지고, 웃돈 17%를 넘으면 최저 DSCR이 1.3배 아래로 떨어진다. 은행이 실제로는 빌려주지 않을 금액을 빌려준다고 가정한 셈이다. 대출 규모를 DSCR로 정하면 경계는 상업 대출 29.3%, 정책금융 51.3%로 각각 3.2%포인트, 1.3%포인트 낮아진다. 상업 대출 쪽이 더 많이 움직이는 이유는 상업 대출의 짧은 만기가 DSCR 제약에 먼저 걸리기 때문이다.</p>
+<h4>5.2 웃돈별 결과</h4>
+<p>표 2. 웃돈별 대출 규모, 지분 IRR, 정책금융 혜택(금액 단위: 백만 달러)</p>
+<table>
+<thead>
+<tr>
+<th>웃돈</th>
+<th>총사업비</th>
+<th>상업 대출액</th>
+<th>상업 IRR</th>
+<th>정책 대출액</th>
+<th>정책 IRR</th>
+<th>최소 금리(18년)</th>
+<th>최소 혜택</th>
+<th>고정 조건 혜택</th>
+<th>초과 지원</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>100</td>
+<td>60.0</td>
+<td>24.5%</td>
+<td>60.0</td>
+<td>30.8%</td>
+<td>7.00%</td>
+<td>0</td>
+<td>8.4</td>
+<td>8.4</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>120</td>
+<td>70.2</td>
+<td>15.7%</td>
+<td>72.0</td>
+<td>22.5%</td>
+<td>7.00%</td>
+<td>0</td>
+<td>10.0</td>
+<td>10.0</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>130</td>
+<td>70.2</td>
+<td>11.8%</td>
+<td>78.0</td>
+<td>19.0%</td>
+<td>7.00%</td>
+<td>0</td>
+<td>10.9</td>
+<td>10.9</td>
+</tr>
+<tr>
+<td>32%</td>
+<td>132</td>
+<td>70.2</td>
+<td>11.2%</td>
+<td>79.2</td>
+<td>18.3%</td>
+<td>7.00%</td>
+<td>0</td>
+<td>11.0</td>
+<td>11.0</td>
+</tr>
+<tr>
+<td>35%</td>
+<td>135</td>
+<td>70.2</td>
+<td>10.3%</td>
+<td>81.0</td>
+<td>17.3%</td>
+<td>6.91%</td>
+<td>0.5</td>
+<td>11.3</td>
+<td>10.8</td>
+</tr>
+<tr>
+<td>40%</td>
+<td>140</td>
+<td>70.2</td>
+<td>9.1%</td>
+<td>84.0</td>
+<td>15.8%</td>
+<td>6.28%</td>
+<td>4.2</td>
+<td>11.7</td>
+<td>7.6</td>
+</tr>
+<tr>
+<td>45%</td>
+<td>145</td>
+<td>70.2</td>
+<td>8.1%</td>
+<td>87.0</td>
+<td>14.2%</td>
+<td>5.69%</td>
+<td>7.8</td>
+<td>12.1</td>
+<td>4.3</td>
+</tr>
+<tr>
+<td>50%</td>
+<td>150</td>
+<td>70.2</td>
+<td>7.2%</td>
+<td>89.0</td>
+<td>12.5%</td>
+<td>5.14%</td>
+<td>11.5</td>
+<td>12.4</td>
+<td>0.9</td>
+</tr>
+<tr>
+<td>55%</td>
+<td>155</td>
+<td>70.2</td>
+<td>6.4%</td>
+<td>89.0</td>
+<td>10.6%</td>
+<td>4.62%</td>
+<td>15.1</td>
+<td>12.4</td>
+<td>-2.7</td>
+</tr>
+</tbody>
+</table>
+<p>주: 상업 대출은 7%·15년, 정책 대출은 5%·18년. 대출액은 최저 DSCR 1.3배와 부채비율 60% 중 작은 쪽. 최소 금리는 만기 18년에서 지분 IRR이 12%가 되는 가장 높은 금리. 혜택은 대출 원리금을 7%로 할인한 현재가치와 대출액의 차이.</p>
+<p>표 2에서 세 가지를 읽을 수 있다. 첫째, 상업 대출액은 웃돈 20% 근처부터 7,020만 달러에서 멈춘다. 이 금액이 이 사업의 현금흐름이 7%·15년 조건에서 감당할 수 있는 최대치이고, 그 뒤의 웃돈은 모두 지분이 진다. 그래서 상업 대출 IRR은 웃돈 10%포인트마다 약 2%포인트씩 떨어진다. 둘째, 웃돈 29~33%에서는 금리를 낮출 필요가 없다. 만기만 15년에서 18년으로 늘려도 대출액이 늘어 지분 IRR이 12%를 넘는다(웃돈 32%에서 12.99%). 이 구간에서 필요한 것은 금리 혜택이 아니라 긴 만기다. 셋째, 고정 조건의 혜택은 웃돈에 따라 거의 변하지 않지만(840만~1,240만 달러) 필요한 최소 혜택은 0에서 1,150만 달러까지 빠르게 커진다. 그래서 웃돈이 낮을수록 초과 지원이 크다.</p>
+<h4>5.3 업계 웃돈에서의 결과</h4>
+<p>2.2절의 업계 원가로 계산한 웃돈 32~40%는 추가성 구간(29.3~51.3%) 안에 있다. 웃돈이 32%라면 정책금융은 사업을 서게 하지만, 사업을 서게 하는 데 필요한 것은 만기 연장뿐이고 고정 조건이 주는 약 1,100만 달러의 금리 혜택은 모두 초과 지원이다. 웃돈이 40%라면 최소 금리는 6.28%로, 필요한 혜택 약 420만 달러에 고정 조건은 약 1,170만 달러를 주어 755만 달러(혜택의 64%)가 초과 지원이다. 웃돈이 50%에 가까워져야 고정 조건이 필요한 수준과 비슷해진다.</p>
+<h4>5.4 민감도</h4>
+<p>표 3. 추가성 구간의 경계(웃돈, 총사업비 대비)</p>
+<table>
+<thead>
+<tr>
+<th>바꾼 가정</th>
+<th>값</th>
+<th>상업 대출 경계 π<sub>c</sub></th>
+<th>정책금융 경계 π<sub>p</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>톨링 (kW당 월)</td>
+<td>8달러</td>
+<td>0%</td>
+<td>15.6%</td>
+</tr>
+<tr>
+<td></td>
+<td>9달러</td>
+<td>14.1%</td>
+<td>33.4%</td>
+</tr>
+<tr>
+<td></td>
+<td>10달러(기준)</td>
+<td>29.3%</td>
+<td>51.3%</td>
+</tr>
+<tr>
+<td></td>
+<td>11달러</td>
+<td>44.4%</td>
+<td>69.1%</td>
+</tr>
+<tr>
+<td></td>
+<td>12달러</td>
+<td>59.6%</td>
+<td>87.0%</td>
+</tr>
+<tr>
+<td>목표 지분 IRR</td>
+<td>10%</td>
+<td>36.3%</td>
+<td>56.9%</td>
+</tr>
+<tr>
+<td></td>
+<td>12%(기준)</td>
+<td>29.3%</td>
+<td>51.3%</td>
+</tr>
+<tr>
+<td></td>
+<td>14%</td>
+<td>23.8%</td>
+<td>45.8%</td>
+</tr>
+</tbody>
+</table>
+<p>결과는 톨링 가격에 가장 민감하다. 톨링이 kW당 월 1달러 바뀌면 두 경계가 모두 약 15%포인트 움직인다. 구간의 폭(π<sub>p</sub> − π<sub>c</sub>)은 톨링과 관계없이 약 16~27%포인트로 유지된다. 따라서 '정책금융이 추가적인 웃돈의 폭'은 비교적 안정적이지만, 그 폭이 어디에 있는지는 사업의 수입에 달려 있다. 같은 웃돈 35%의 사업이라도 톨링이 9달러인 시장에서는 정책금융으로도 서지 않고, 11달러인 시장에서는 상업 대출만으로 선다.</p>
+<h4>5.5 전기 가격으로 메우는 경로</h4>
+<p>웃돈을 정책금융 대신 수입으로 메울 수도 있다. 상업 대출로 지분 IRR 12%를 맞추는 데 필요한 톨링은 웃돈 0%에서 kW당 월 8.07달러, 32%에서 10.18달러, 40%에서 10.71달러다. 웃돈 32%를 수입으로 메우려면 기준 톨링(10달러)보다 월 0.18달러, 즉 1.8% 높은 계약이 필요하다. 이 숫자는 공급망 규칙의 비용이 결국 전력 구매자에게 넘어갈 수 있음을 뜻한다. 미국 용량시장 가격이 오르는 지역에서는 이 경로가 정책금융보다 먼저 열릴 수 있고, 그만큼 정책금융은 한계 밖 지원이 되기 쉽다.</p>
+<h3 id="p1-ms7">6. 실증 설계</h3>
+<p>5절의 결과는 모형에서 나온다. 모형이 맞다면 자료에서 세 가지가 보여야 한다. 이 절은 각각을 확인할 자료와 추정식을 정한다. 이 판에는 추정 결과가 없다. 작업 환경에서 공개 통계 사이트에 직접 접속할 수 없어서, 자료를 내려받아 올리면 부록 B의 코드로 바로 돌릴 수 있게 준비했다.</p>
+<h4>6.1 예측 1: 규칙 시행 뒤 미국의 ESS 배터리 수입 원산지가 바뀐다</h4>
+<p>규칙이 비용을 늘린다면 사업자는 2026년 착공분부터 중국산 대신 한국·일본산 셀을 산다. 미국 수입 통계(USA Trade Online)의 HS 8507.60(리튬이온 축전지) 월별 수입액을 원산지별로 받아 다음 식을 추정한다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ln</mi><mo>⁡</mo><msub><mi>M</mi><mrow><mi>c</mi><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>α</mi><mi>c</mi></msub><mo>+</mo><msub><mi>γ</mi><mi>t</mi></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>k</mi><mo mathvariant="normal">≠</mo><mo>−</mo><mn>1</mn></mrow></munder><msub><mi>β</mi><mi>k</mi></msub><mo>⋅</mo><mn mathvariant="bold">1</mn><mo stretchy="false">[</mo><mi>t</mi><mo>−</mo><msup><mi>T</mi><mo lspace="0em" rspace="0em">∗</mo></msup><mo>=</mo><mi>k</mi><mo stretchy="false">]</mo><mo>⋅</mo><mi>N</mi><mi>o</mi><mi>n</mi><mi>C</mi><mi>h</mi><mi>i</mi><mi>n</mi><msub><mi>a</mi><mi>c</mi></msub><mo>+</mo><msub><mi>ε</mi><mrow><mi>c</mi><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\ln M_{ct} = \alpha_c + \gamma_t + \sum_{k \ne -1} \beta_k \cdot \mathbf{1}[t - T^{*} = k] \cdot NonChina_c + \varepsilon_{ct}</annotation></semantics></math></span></div>
+<p>M은 원산지 c의 t월 수입액, T*는 OBBBA 제정월(2025년 7월), NonChina는 한국·일본·EU 등 비중국 원산지 여부다. β<sub>k</sub>는 제정 전후 비중국 원산지의 수입이 중국산에 비해 얼마나 늘었는지를 달마다 보여준다. 제정 전 β<sub>k</sub>가 0에 가까워야 비교가 성립한다. HS 8507.60에는 전기차용 배터리도 섞여 있으므로, 같은 식을 전기차 배터리 비중이 큰 원산지(예: 헝가리, 폴란드)와 나눠 돌려 결과가 ESS에서 오는지 확인한다.</p>
+<h4>6.2 예측 2: 2025년 말에 착공이 몰린다</h4>
+<p>2025년 말까지 착공하면 규칙을 피할 수 있으므로, 모형이 맞다면 2025년 하반기에 착공 또는 장비 선구매가 몰리고 2026년 상반기에 줄어야 한다. EIA-860M의 월별 계획 설비 자료에서 배터리 저장 사업의 착공 상태 변경 시점을 세어, 2025년 하반기 착공 건수를 2023~2024년 같은 기간과 비교한다. 같은 시기에 태양광도 공제 일정이 바뀌었으므로, 단독형 ESS와 태양광 결합형 ESS를 나눠 본다.</p>
+<h4>6.3 예측 3: 정책금융은 웃돈이 큰 사업에 들어간다</h4>
+<p>추가성이 있다면 정책금융은 웃돈이 큰 사업, 곧 동맹국 셀 비중이 높고 톨링이 낮은 사업에 집중돼야 한다. 공개 자료로는 수출입은행·무역보험공사·JBIC·미국 DOE 대출사무국(LPO)의 ESS 관련 공개 거래 공시와 IJGlobal 같은 거래 데이터베이스를 쓸 수 있다. 사업별로 정책금융 참여 여부(0/1)를 지역 용량가격과 공급자 국적에 회귀한다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>E</mi><mi>C</mi><msub><mi>A</mi><mi>i</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mtext> </mtext><mi>A</mi><mi>l</mi><mi>l</mi><mi>i</mi><mi>e</mi><mi>d</mi><mi>C</mi><mi>e</mi><mi>l</mi><msub><mi>l</mi><mi>i</mi></msub><mo>+</mo><msub><mi>δ</mi><mn>2</mn></msub><mtext> </mtext><mi>C</mi><mi>a</mi><mi>p</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><msub><mi>e</mi><mrow><mi>r</mi><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></mrow></msub><mo>+</mo><msub><mi>δ</mi><mn>3</mn></msub><mtext> </mtext><mi>A</mi><mi>l</mi><mi>l</mi><mi>i</mi><mi>e</mi><mi>d</mi><mi>C</mi><mi>e</mi><mi>l</mi><msub><mi>l</mi><mi>i</mi></msub><mo>×</mo><mi>C</mi><mi>a</mi><mi>p</mi><mi>P</mi><mi>r</mi><mi>i</mi><mi>c</mi><msub><mi>e</mi><mrow><mi>r</mi><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></mrow></msub><mo>+</mo><msubsup><mi>X</mi><mi>i</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mi>θ</mi><mo>+</mo><msub><mi>u</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">ECA_{i} = \delta_0 + \delta_1 \, AlliedCell_i + \delta_2 \, CapPrice_{r(i)} + \delta_3 \, AlliedCell_i \times CapPrice_{r(i)} + X_i&#x27;\theta + u_i</annotation></semantics></math></span></div>
+<p>모형은 δ1 &gt; 0, δ3 &lt; 0을 예측한다. 동맹국 셀을 쓰는 사업일수록, 그리고 그런 사업이 용량가격이 낮은 지역에 있을수록 정책금융이 필요하다. 거래 수가 적을 것이므로 이 부분은 인과 추정이 아니라 기술 통계로 보고한다.</p>
+<h4>6.4 자료와 이용 원칙</h4>
+<p>세 예측 모두 공개 자료만 쓴다. 저자가 일하는 기관의 내부 거래 자료와 심사 자료는 쓰지 않는다. 공개 공시에서 확인되지 않는 거래 조건은 [확인 필요]로 남긴다.</p>
+<h3 id="p1-ms8">7. 논의</h3>
+<h4>7.1 조건을 웃돈에 연동하는 설계</h4>
+<p>5절의 결과는 정책금융의 조건을 하나로 고정하면 웃돈이 낮은 사업에 지원이 남는다는 것이다. 대안은 두 가지다. 하나는 만기 우선 원칙이다. 웃돈이 추가성 구간의 아래쪽(29~33%)에 있는 사업에는 상업 금리로 빌려주되 만기만 늘려준다. 이 경우 금리 혜택이 없으므로 초과 지원도 없다. 다른 하나는 웃돈 연동 금리다. 사업자가 제출한 공급계약서에서 동맹국 셀 비용과 중국산 대비 가격 차이를 확인하고, 표 2의 최소 금리에 일정한 여유를 더한 금리를 적용한다. 두 방식 모두 정책금융기관이 사업의 현금흐름 모형을 직접 검토해야 하므로 심사 비용이 든다. 그 비용이 사업당 초과 지원(웃돈 40%에서 약 755만 달러)보다 작다면 연동 설계가 낫다.</p>
+<h4>7.2 한국 정책금융에 대한 함의</h4>
+<p>북미 비중국계 ESS 셀 공장이 모두 한국 기업과 연결돼 있다는 사실은 한국 정책금융이 이 시장에서 두 가지 역할을 동시에 할 수 있음을 뜻한다. 하나는 한국 기업의 수출과 현지 생산을 지원하는 역할이고, 다른 하나는 미국 사업의 PF에 들어가 사업을 서게 하는 역할이다. 이 글의 결과는 두 번째 역할에서 지원 규모를 사업마다 다르게 정할 근거를 준다. 공제 이전 시장에서 ESS 공제가 액면가의 92~95센트에 거래된다는 점을 고려하면, 미국 사업주는 공제와 정책금융을 함께 쓸 수 있다[확인 필요]. 정책금융이 공제 이전과 겹칠 때 혜택이 어떻게 나뉘는지는 다음 판에서 다룬다.</p>
+<h4>7.3 한계</h4>
+<p>첫째, 모형은 사업 하나다. 실제 사업은 규모, 계약 형태, 지역 전력시장이 다르고, 특히 톨링 가격에 따라 경계가 크게 움직인다(5.4절). 둘째, 공제를 1년 차 현금으로 단순화했다. 실제로는 공제 이전 할인, 세무 지분 구조, 브리지론이 끼어 있어 지분 IRR이 달라질 수 있다. 셋째, 웃돈은 업계 원가 조사 하나에서 계산했다. 한국산 셀이 미국 현지 공장에서 나오면 관세와 운송비가 없어 웃돈이 더 작을 수 있다. 넷째, 6절의 실증은 아직 돌리지 않았다. 다섯째, 투자자 목표수익률 12%는 가정이며 사업과 투자자마다 다르다.</p>
+<h3 id="p1-ms9">8. 결론</h3>
+<p>미국의 금지외국법인 규칙은 ESS 사업에 비중국계 배터리를 쓰게 하고, 그 웃돈은 사업이 빌릴 수 있는 돈을 줄인다. 대출 규모를 현금흐름으로 정하는 모형에서 정책금융은 웃돈이 총사업비의 약 29~51%일 때만 추가적이다. 업계 원가로 추정한 웃돈 32~40%는 이 구간 안에 있으므로 정책금융은 실제로 사업을 서게 할 수 있다. 그러나 이 구간 안에서도 필요한 지원은 웃돈마다 다르고, 고정 조건의 정책금융은 웃돈이 낮은 사업에 필요 이상을 준다. 웃돈 32%에서는 만기 연장만으로 충분하고, 40%에서는 고정 조건 혜택의 64%가 초과 지원이다. 정책금융의 조건을 웃돈에 맞춰 정하면 같은 사업을 더 적은 지원으로 지을 수 있다. 결과는 톨링 가격에 크게 좌우되므로, 다음 판은 지역별 용량시장 가격과 실제 거래 자료로 6절의 실증을 돌려 경계를 확인한다.</p>
+<h3 id="p1-ms10">참고문헌</h3>
+<p>Aldy, J. E. (2025). How big is the "biggest climate spending bill ever"? Key factors influencing the Inflation Reduction Act's clean energy impacts. National Tax Journal, 78(1), 201–221.</p>
+<p>Balkir, [이름 확인 필요] (2026). Green subsidies and local transitions: Evidence from energy communities. arXiv:2604.00582.</p>
+<p>Bistline, J., Mehrotra, N., &amp; Wolfram, C. (2023). Economic implications of the climate provisions of the Inflation Reduction Act. Brookings Papers on Economic Activity, Spring 2023.</p>
+<p>Bistline, J., &amp; Watten, A. (2025). Inframarginal investments with clean energy subsidies: Evidence from the Inflation Reduction Act. AEA 2025 Annual Meeting paper [게재 여부 확인 필요].</p>
+<p>Broccolini, C., Lotti, G., Maffioli, A., Presbitero, A. F., &amp; Stucchi, R. (2021). Mobilization effects of multilateral development banks. World Bank Economic Review, 35(2), 521–543.</p>
+<p>Egli, F., Steffen, B., &amp; Schmidt, T. S. (2018). A dynamic analysis of financing conditions for renewable energy technologies. Nature Energy, 3, 1084–1092.</p>
+<p>Felbermayr, G. J., &amp; Yalcin, E. (2013). Export credit guarantees and export performance: An empirical analysis for Germany. The World Economy, 36(8), 967–999.</p>
+<p>Kabir, P., Matray, A., Müller, K., &amp; Xu, C. (2025). EXIM's exit: The real effects of trade financing by export credit agencies. NBER Working Paper 32019 (revised March 2025) [이름 머리글자 확인 필요].</p>
+<p>Mayer Brown (2023). OECD Arrangement on officially supported export credits: 2023 modernisation [제목 확인 필요].</p>
+<p>Modo Energy (2026). Can US BESS developers risk losing the tax credit over FEOC rules? 업계 리서치.</p>
+<p>Waidelich, P., Krug, J., &amp; Steffen, B. (2025). Mobilizing credit for clean energy: De-risking and public loan provision under learning spillovers. Journal of Environmental Economics and Management, 133, 103222.</p>
+<p>Waidelich, P., &amp; Steffen, B. (2024). Renewable energy financing by state investment banks: Evidence from OECD countries. Energy Economics, 132, 107455.</p>
+<p>김현욱 (2005). 재정자금을 이용한 중소기업 정책금융의 수익성 개선효과. 『한국개발연구』, 2005년 II호.</p>
+<p>송정석·남윤미·김창봉 (2021). 수출보험의 내생성 및 상호작용 고려 하에서의 수출촉진 효과 분석. 『무역금융보험연구』, 22(5), 3–19.</p>
+<h3 id="p1-ms11">부록 A. 모형 수식</h3>
+<p>연도 t(1~20)의 원리금 상환 전 현금흐름은 톨링 수입에서 운영비를 뺀 값이다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mi>F</mi><mi>A</mi><mi>D</mi><msub><mi>S</mi><mi>t</mi></msub><mo>=</mo><mn>12</mn><mo>⋅</mo><mi>p</mi><mo>⋅</mo><mi>M</mi><mi>W</mi><mo>−</mo><mi>c</mi><mo>⋅</mo><mi>M</mi><mi>W</mi><mo>⋅</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>g</mi><msup><mo stretchy="false">)</mo><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">CFADS_t = 12 \cdot p \cdot MW - c \cdot MW \cdot (1+g)^{t-1}</annotation></semantics></math></span></div>
+<p>p는 톨링 가격(kW당 월), c는 kW당 연 운영비, g는 운영비 상승률이다. 총사업비는 K = k·MWh·(1+π)이고 k는 kWh당 단가다. 지분 현금흐름은 0년에 −(K − D), t년에 CFADS<sub>t</sub> − DS<sub>t</sub> + ITC·1[t=1]이다. 원리금 DS<sub>t</sub>는 대출 기간 동안 D·r/(1−(1+r)^−n)로 일정하다. 정책 대출의 혜택은 다음과 같다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>G</mi><mi>E</mi><mo>=</mo><mi>D</mi><mo>−</mo><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mfrac><mrow><mi>D</mi><mo>⋅</mo><mi>a</mi><mo stretchy="false">(</mo><msub><mi>r</mi><mi>p</mi></msub><mo separator="true">,</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><msub><mi>r</mi><mi>c</mi></msub><msup><mo stretchy="false">)</mo><mi>t</mi></msup></mrow></mfrac><mo separator="true">,</mo><mspace width="1em"/><mi>a</mi><mo stretchy="false">(</mo><mi>r</mi><mo separator="true">,</mo><mi>n</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mi>r</mi><mrow><mn>1</mn><mo>−</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mi>n</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">GE = D - \sum_{t=1}^{n} \frac{D \cdot a(r_p, n)}{(1+r_c)^{t}}, \quad a(r,n) = \frac{r}{1-(1+r)^{-n}}</annotation></semantics></math></span></div>
+<p>r<sub>p</sub>는 정책 금리, r<sub>c</sub>는 상업 금리(7%)다.</p>
+<h3 id="p1-ms12">부록 B. 재현 코드</h3>
+<p>모형은 Python 파일 두 개(model.py 83줄, analysis.py 112줄)다. model.py는 현금흐름, 대출 규모, IRR, 혜택을 계산하고, analysis.py는 경계 웃돈, 표 2, 표 3, 필요 톨링을 계산해 results.json으로 저장한다. 실증 코드(6절)는 자료를 받으면 같은 폴더에 추가한다.</p></div>
+<h2 id="p1-0">논문1 한눈에 — 정책금융은 언제 추가적인가</h2>
 <div class="tl">
 <div class="tl-i past"><b>2015.7</b><span>미 EXIM 인가 만료, 2019년까지 사실상 중단</span></div>
 <div class="tl-i"><b>2022.8</b><span>IRA, 독립형 ESS에 ITC</span></div>
@@ -1100,6 +1484,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <div class="tl-i ess"><b>2030</b><span>비중국 비율 75%</span></div>
 </div>
 <p class="hc">공급망 규칙이 동맹국 배터리에 웃돈을 붙일 때, 정책금융이 '없었으면 지어지지 않았을' 사업만 골라 돕는 구간은 어디인가.</p>
+<p class="upd">v5에서 대출 규모를 DSCR로 정하자 경계는 상업 대출 29%, 정책금융 51%로 바뀌었다(위 원고 5절). 아래 문단의 17%·48%는 부채비율 60% 고정 때의 숫자다.</p>
 <p>v4 원고의 모형은 웃돈이 약 17%를 넘으면 상업 대출만으로는 은행 기준(DSCR 1.3배)을 못 넘고, 정책금융이 붙으면 그 한계가 약 48%까지 늘어난다고 계산했다. 이 목록은 그 계산을 학계의 말로 옮기는 데 필요한 문헌이다. 정책금융이 실제로 돈의 흐름을 바꿨는지(추가성), 보조금 없이도 지어졌을 사업에 돈이 갔는지(한계 밖 투자), 공공 대출이 은행을 끌어들이는지 밀어내는지가 세 축이다.</p>
 <table class="design">
 <tbody>
@@ -1262,7 +1647,294 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p>160개국 패널에서 수출 대상국의 정치·제도적 안정성을 도구변수로 써서 수출보험과 수출의 양방향 관계를 다룬다.</p>
 <p><strong>다시 보면</strong> 역인과를 도구변수로 다룬 국내 사례다. 다만 도구변수가 수출에 직접 영향을 줄 수 있어(배제 제약) 그대로 따르기보다 반면교사로 읽는다.</p>
 </article>
-<article class="pane" data-tab="p2"><h2 id="p2-0">논문2 한눈에 — AI 데이터센터 시대 태양광·BESS 수익계약과 금융</h2>
+<article class="pane" data-tab="p2"><h2 id="p2-ms">원고 v1 전문 — 데이터센터 계약은 대출을 얼마나 늘리는가: 수익계약 유형별 대출 규모와 최소 계약가격 — 미국 태양광·ESS 사례 <span class="new">2026-12-06 추가</span></h2>
+<p class="src">How Much More Can a Data-Center Contract Borrow? Revenue Quality, Debt Sizing and Minimum Contract Prices for U.S. Solar-plus-Storage<br>REPF·대학원 폴더의 Claude 문서와 같은 내용이다(선행연구 브리핑·집필메모 탭은 문서에만 있다). [확인 필요] 표시는 원문 확인 전 항목이다.</p>
+<div class="ms"><h3 id="p2-ms1">초록</h3>
+<p>데이터센터는 24시간 일정한 전력을 장기로 사려 하고, 신용도가 높다. 이런 구매자와 계약한 발전사업은 같은 설비라도 은행에서 더 많이 빌릴 수 있다. 이 글은 그 차이가 얼마인지 계산한다. 미국에 짓는 태양광 100MW와 ESS 400MWh 결합 사업 하나를 두고, 수입을 머천트(시장 판매), 부분 계약, 기업 PPA, 데이터센터 24/7 계약, 정부 차액계약(CfD) 다섯 가지로 바꾸어 가며 투자자의 요구수익률과 은행의 DSCR 기준을 함께 맞추는 최소 계약가격을 역산했다. 계약 유형별 금융 조건은 Gohdes and Simshauser(2022)의 PF 실무자 설문값을 썼다.</p>
+<p>머천트 사업의 최소 가격은 MWh당 128.5달러, 데이터센터 24/7 계약은 107.2달러로 21.3달러(17%) 낮다. 부채비율은 51%에서 67%로 오른다. 차이의 58%(12.4달러)는 지분 투자자가 낮은 수익률을 받아들이는 데서, 23%(4.8달러)는 은행이 DSCR 기준을 낮추는 데서, 19%(4.1달러)는 대출 스프레드가 줄어드는 데서 온다. 데이터센터 계약의 가치는 구매자가 내는 가격보다 사업이 받아들일 수 있는 가격의 하한을 낮추는 데 있다. 2024년 PJM 용량가격 급등을 이용해 이 경로를 자료로 확인할 실증 설계를 함께 제시한다.</p>
+<p>키워드: 데이터센터, 전력구매계약, 프로젝트 파이낸스, 수입의 질, 대출 규모, 태양광, 에너지저장장치</p>
+<p>Abstract. Data centers buy round-the-clock power on long contracts and carry strong credit. I compute how much this lets a generation project borrow. For an illustrative U.S. project of 100 MW solar with 400 MWh storage, I solve for the minimum contract price that meets both the equity hurdle and the lender's DSCR test under five revenue types: merchant, 50% contracted, corporate PPA, data-center 24/7 contract and government contract-for-difference, using financing terms from the Gohdes and Simshauser (2022) practitioner survey. The minimum price falls from $128.5/MWh under merchant revenue to $107.2/MWh under a data-center contract, a reduction of $21.3 (17%), while gearing rises from 51% to 67%. A Shapley decomposition attributes 58% of the gap to lower equity returns, 23% to looser DSCR targets and 19% to tighter loan spreads. I also set out a design that uses the 2024 PJM capacity-price shock to test the mechanism.</p>
+<h3 id="p2-ms2">1. 서론</h3>
+<p>미국 데이터센터의 전력 사용은 2023년 전체 전력 사용의 4.4%였고 2028년에는 6.7~12%가 될 수 있다(Shehabi et al., 2024). 이미 지어진 데이터센터만으로 미국 도매전력 가격이 평균 2~6% 올랐다는 추정도 있다(Kay, Reaser and Taylor, 2026). 데이터센터 운영사는 전력을 시장에서 그때그때 사기보다 발전사업자와 장기계약을 맺고, 최근에는 연간 총량이 아니라 시간대별로 청정전력을 맞추는 24/7 계약을 찾는다. 이런 계약은 발전사업 쪽에서 보면 수입이 확실해지는 일이다.</p>
+<p>프로젝트 파이낸스에서 은행은 수입이 확실할수록 많이 빌려준다. 수입이 확실하면 은행은 낮은 DSCR(원리금상환비율) 기준을 받아들이고 낮은 스프레드를 붙인다. 지분 투자자도 위험이 작으니 낮은 수익률을 받아들인다. 그래서 같은 설비라도 어떤 계약을 맺느냐에 따라 사업이 받아야 하는 최소 가격이 달라진다. Gohdes and Simshauser(2022)는 호주 전력시장에서 이 효과를 계산해 진입 비용이 기술 원가만이 아니라 수입의 질로 정해진다는 것을 보였다.</p>
+<p>이 글의 질문은 데이터센터 계약이 미국 태양광·ESS 사업의 대출 규모와 최소 계약가격을 얼마나 바꾸는가이다. 태양광 100MW와 ESS 400MWh를 묶은 사업 하나를 두고, 계약 유형 다섯 가지마다 지분 IRR이 투자자 요구수익률과 같아지고 최저 DSCR이 은행 기준을 지키는 최소 가격을 역산했다.</p>
+<p>결과는 세 가지다. 첫째, 데이터센터 24/7 계약의 최소 가격은 MWh당 107.2달러로 머천트(128.5달러)보다 21.3달러(17%) 낮고, 부채비율은 51%에서 67%로 오른다. 둘째, 이 차이의 58%는 지분수익률, 23%는 DSCR 기준, 19%는 대출 스프레드에서 온다. 돈을 빌리는 조건보다 지분 투자자가 받아들이는 수익률의 변화가 더 크다. 셋째, 데이터센터 계약은 정부 차액계약(103.5달러)과 기업 PPA(109.3달러) 사이에 있다. 신용도 높은 민간 구매자의 장기계약이 정부 계약에 가까운 금융 효과를 낸다.</p>
+<p>기여는 두 가지다. Gohdes and Simshauser(2022)의 방법을 미국 태양광·ESS와 데이터센터 계약에 처음 적용해 계약 유형별 차이를 숫자로 보였다. 그리고 데이터센터 수요가 가격을 올렸다는 Kay, Reaser and Taylor(2026)의 결과와 계약이 대출 규모를 바꾼다는 PF 문헌을 잇는 경로를 실증할 설계를 제시했다. 이번 판의 계약 유형별 금융 조건은 호주 설문값이라 미국 값으로 바꿔야 하며, 이것이 다음 판의 첫 작업이다.</p>
+<h3 id="p2-ms3">2. 배경</h3>
+<h4>2.1 데이터센터 수요와 전력 가격</h4>
+<p>데이터센터 수요는 일부 지역에 몰려 있다. 미국 동부 13개 주를 맡는 계통운영자 PJM에서는 2024년 용량시장 경매 가격이 전년의 약 9배로 올랐다 [원문 확인 필요]. 용량시장은 발전사업자가 미래 특정 연도에 발전 능력을 내놓겠다고 약속하고 그 대가를 받는 시장이다. 가격이 오른 것은 계통이 예상하는 최대 수요가 늘었고 공급이 따라가지 못했다는 뜻이다. 반면 북미 태양광 PPA 가격 지수는 2026년 3분기 MWh당 64.23달러로 1년 전보다 6% 올랐다(LevelTen, 2026). 이 지수는 태양광 단독 사업의 가격이어서, 4시간 ESS를 붙여 밤에도 전력을 내는 이 글의 사업 가격과 직접 비교할 수 없다.</p>
+<h4>2.2 계약 유형</h4>
+<p>표 1. 이 글이 비교하는 다섯 가지 수입 유형</p>
+<table>
+<thead>
+<tr>
+<th>유형</th>
+<th>누가 가격 위험을 지나</th>
+<th>구매자</th>
+<th>수입의 확실성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>머천트</td>
+<td>사업주 전부</td>
+<td>도매시장</td>
+<td>낮음</td>
+</tr>
+<tr>
+<td>부분 계약(50%)</td>
+<td>절반씩</td>
+<td>기업 + 도매시장</td>
+<td>중간</td>
+</tr>
+<tr>
+<td>기업 PPA 전량</td>
+<td>구매자(고정가)</td>
+<td>일반 기업</td>
+<td>높음</td>
+</tr>
+<tr>
+<td>데이터센터 24/7 전량</td>
+<td>구매자(고정가, 시간대별 물량)</td>
+<td>신용도 높은 대형 IT 기업</td>
+<td>높음</td>
+</tr>
+<tr>
+<td>정부 CfD 전량</td>
+<td>정부(기준가와 시장가의 차액 정산)</td>
+<td>정부 또는 공기업</td>
+<td>가장 높음</td>
+</tr>
+</tbody>
+</table>
+<p>24/7 계약은 구매자가 연간 사용량이 아니라 시간마다 쓰는 전력을 청정전력으로 맞추려는 계약이다. 태양광만으로는 밤 시간을 채울 수 없으므로 ESS가 붙어야 하고, 그래서 이 글의 사업은 태양광과 ESS의 결합형이다. 시간대별 매칭은 계통 배출도 더 확실하게 줄인다(Riepin and Brown, 2024; Ricks and Jenkins, 2024).</p>
+<h4>2.3 수입의 질과 대출</h4>
+<p>텍사스(ERCOT)에서는 배터리 시장 수입이 약해지자 개발사들이 고정 수입을 주는 톨링 계약으로 옮겨 갔고, 2025년 9월까지 알려진 톨링 계약이 10건, 1.6GW였다(Modo Energy, 2025). 업계는 이 계약을 대출을 받기 위한 장치로 설명한다. 계약이 수입을 확실하게 만들고, 확실한 수입이 대출 규모를 키우고, 큰 대출이 지분 부담을 줄인다는 연결이 이 글의 모형이다.</p>
+<h3 id="p2-ms4">3. 모형과 가정</h3>
+<h4>3.1 사업</h4>
+<p>표 2. 사업 가정(모두 설명용 값)</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설비</td>
+<td>태양광 100MWac + ESS 400MWh(4시간)</td>
+</tr>
+<tr>
+<td>총사업비</td>
+<td>태양광 kWac당 1,200달러 + ESS kWh당 300달러 = 2억 4,000만 달러</td>
+</tr>
+<tr>
+<td>투자세액공제</td>
+<td>30%, 준공 때 제3자에게 1달러당 0.93달러에 양도</td>
+</tr>
+<tr>
+<td>실제 투입액</td>
+<td>양도 대금을 뺀 1억 7,300만 달러</td>
+</tr>
+<tr>
+<td>공급량</td>
+<td>1년차 193GWh(이용률 25%, 저장 손실 등 12% 차감), 매년 0.5% 감소</td>
+</tr>
+<tr>
+<td>운영비</td>
+<td>1년차 350만 달러, 연 2% 상승</td>
+</tr>
+<tr>
+<td>사업 기간</td>
+<td>20년</td>
+</tr>
+<tr>
+<td>대출</td>
+<td>기준금리 4.5% + 스프레드, 만기 18년, 원리금 균등상환</td>
+</tr>
+<tr>
+<td>대출 규모</td>
+<td>최저 DSCR 목표를 지키는 최대액, 단 실제 투입액의 80% 이하</td>
+</tr>
+</tbody>
+</table>
+<p>세액공제는 논문1과 달리 양도 대금으로 다뤘다. IRA 이후 미국에서는 사업주가 세액공제를 현금을 받고 팔 수 있게 됐고, 이 모형에서는 그 대금이 총사업비를 줄이는 것으로 처리했다.</p>
+<h4>3.2 계약 유형별 금융 조건</h4>
+<p>표 3. 계약 유형별 금융 조건</p>
+<table>
+<thead>
+<tr>
+<th>유형</th>
+<th>대출 스프레드</th>
+<th>지분 요구수익률</th>
+<th>DSCR 목표</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>머천트</td>
+<td>2.60%</td>
+<td>12.25%</td>
+<td>2.00배</td>
+</tr>
+<tr>
+<td>부분 계약(50%)</td>
+<td>2.00%</td>
+<td>9.75%</td>
+<td>1.60배</td>
+</tr>
+<tr>
+<td>기업 PPA 전량</td>
+<td>1.80%</td>
+<td>8.00%</td>
+<td>1.35배</td>
+</tr>
+<tr>
+<td>데이터센터 24/7 전량</td>
+<td>1.60%</td>
+<td>7.50%</td>
+<td>1.30배</td>
+</tr>
+<tr>
+<td>정부 CfD 전량</td>
+<td>1.40%</td>
+<td>6.25%</td>
+<td>1.25배</td>
+</tr>
+</tbody>
+</table>
+<p>주: 스프레드와 지분 요구수익률은 Gohdes and Simshauser(2022)의 호주 PF 실무자 설문값을 따랐고, DSCR 목표는 그들이 보고한 범위(1.25~2.2배) 안에서 정한 가정이다. 데이터센터 계약은 호주 설문에 없어 기업 PPA와 정부 계약 사이의 값을 넣었다. 미국 값으로 바꿔야 한다 [확인 필요].</p>
+<h4>3.3 최소 가격의 계산</h4>
+<p>가격 p(MWh당)를 정하면 매년 원리금 상환 전 현금흐름이 정해지고, 그 현금흐름으로 대출액이 정해지며, 대출액으로 지분 현금흐름과 지분 IRR이 정해진다. 최소 가격은 지분 IRR이 요구수익률과 정확히 같아지는 p다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>p</mi><mo lspace="0em" rspace="0em">∗</mo></msup><mo>:</mo><mtext>  </mtext><mi>I</mi><mi>R</mi><mi>R</mi><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mo>−</mo><mo stretchy="false">(</mo><msub><mi>K</mi><mrow><mi>n</mi><mi>e</mi><mi>t</mi></mrow></msub><mo>−</mo><mi>D</mi><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo separator="true">,</mo><mtext>  </mtext><mi>C</mi><msub><mi>F</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo><mo>−</mo><mi>D</mi><msub><mi>S</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mi>C</mi><msub><mi>F</mi><mn>20</mn></msub><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo><mo>−</mo><mi>D</mi><msub><mi>S</mi><mn>20</mn></msub><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mo>=</mo><msub><mi>r</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">p^{*}: \; IRR\big(-(K_{net} - D(p)),\; CF_1(p) - DS_1, \dots, CF_{20}(p) - DS_{20}\big) = r_e</annotation></semantics></math></span></div>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo><mo>=</mo><mi>min</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mfrac><mrow><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi>t</mi><mo>≤</mo><mn>18</mn></mrow></munder><mi>C</mi><msub><mi>F</mi><mi>t</mi></msub><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo></mrow><mrow><mi>D</mi><mi>S</mi><mi>C</mi><msup><mi>R</mi><mo lspace="0em" rspace="0em">∗</mo></msup></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mn>18</mn></mrow></msup></mrow><mi>r</mi></mfrac><mo separator="true">,</mo><mtext>  </mtext><mn>0.8</mn><mtext> </mtext><msub><mi>K</mi><mrow><mi>n</mi><mi>e</mi><mi>t</mi></mrow></msub><mo fence="true">)</mo></mrow><mo separator="true">,</mo><mspace width="1em"/><mi>C</mi><msub><mi>F</mi><mi>t</mi></msub><mo stretchy="false">(</mo><mi>p</mi><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo>⋅</mo><msub><mi>Q</mi><mi>t</mi></msub><mo>−</mo><msub><mi>O</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">D(p) = \min\left( \frac{\min_{t \le 18} CF_t(p)}{DSCR^{*}} \cdot \frac{1-(1+r)^{-18}}{r},\; 0.8\,K_{net} \right), \quad CF_t(p) = p \cdot Q_t - O_t</annotation></semantics></math></span></div>
+<p>계약이 좋아지면 세 경로로 p*가 내려간다. DSCR 목표가 낮아져 같은 현금흐름으로 더 빌리고, 스프레드가 줄어 같은 현금흐름으로 더 빌리고, 지분 요구수익률 r<sub>e</sub>가 낮아져 같은 지분 현금흐름으로도 기준을 넘는다.</p>
+<h3 id="p2-ms5">4. 결과</h3>
+<h4>4.1 계약 유형별 최소 가격</h4>
+<p>표 4. 계약 유형별 최소 가격과 대출 규모</p>
+<table>
+<thead>
+<tr>
+<th>유형</th>
+<th>최소 가격($/MWh)</th>
+<th>머천트 대비</th>
+<th>대출액(백만 달러)</th>
+<th>부채비율</th>
+<th>지분 투입액(백만 달러)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>머천트</td>
+<td>128.5</td>
+<td>—</td>
+<td>89</td>
+<td>51%</td>
+<td>84</td>
+</tr>
+<tr>
+<td>부분 계약(50%)</td>
+<td>115.9</td>
+<td>−12.6</td>
+<td>102</td>
+<td>59%</td>
+<td>71</td>
+</tr>
+<tr>
+<td>기업 PPA 전량</td>
+<td>109.3</td>
+<td>−19.2</td>
+<td>113</td>
+<td>65%</td>
+<td>60</td>
+</tr>
+<tr>
+<td>데이터센터 24/7 전량</td>
+<td>107.2</td>
+<td>−21.3</td>
+<td>116</td>
+<td>67%</td>
+<td>57</td>
+</tr>
+<tr>
+<td>정부 CfD 전량</td>
+<td>103.5</td>
+<td>−25.0</td>
+<td>117</td>
+<td>68%</td>
+<td>56</td>
+</tr>
+</tbody>
+</table>
+<p>주: 부채비율은 세액공제 양도 대금을 뺀 실제 투입액(1억 7,300만 달러) 대비.</p>
+<p>머천트에서 계약으로 갈수록 최소 가격이 내려가고 대출은 늘어난다. 가장 큰 변화는 머천트에서 절반만 계약하는 첫 단계(−12.6달러)에서 일어난다. 그 뒤의 차이는 작아서, 기업 PPA와 데이터센터 계약의 차이는 2.1달러, 데이터센터와 정부 계약의 차이는 3.7달러다. 데이터센터 계약으로 가면 지분 투자자가 내야 할 돈이 8,400만 달러에서 5,700만 달러로 약 3분의 1 줄어든다.</p>
+<h4>4.2 차이는 어디서 오는가</h4>
+<p>머천트와 데이터센터 계약의 차이 21.3달러를 세 조건(DSCR 목표, 스프레드, 지분 요구수익률)으로 나눴다. 세 조건은 서로 영향을 주고받아서, 하나씩만 바꾼 효과(DSCR −7.7, 스프레드 −4.0, 지분수익률 −16.5)를 더하면 −28.2로 전체 차이보다 크다. 그래서 바꾸는 순서 여섯 가지의 평균을 내는 섀플리 분해를 썼다.</p>
+<p>표 5. 머천트 → 데이터센터 계약 최소 가격 차이의 분해</p>
+<table>
+<thead>
+<tr>
+<th>조건</th>
+<th>기여($/MWh)</th>
+<th>비중</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>지분 요구수익률 12.25% → 7.5%</td>
+<td>−12.4</td>
+<td>58%</td>
+</tr>
+<tr>
+<td>DSCR 목표 2.0배 → 1.3배</td>
+<td>−4.8</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>대출 스프레드 2.6% → 1.6%</td>
+<td>−4.1</td>
+<td>19%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td>−21.3</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<p>절반 이상이 지분 쪽에서 온다. 은행이 더 빌려주는 효과(DSCR과 스프레드)를 합쳐도 42%다. 이 결과는 지분 요구수익률 가정에 민감하므로, 미국 데이터센터 계약 사업의 실제 지분수익률을 확인하는 것이 중요하다.</p>
+<h4>4.3 기준금리 민감도</h4>
+<p>기준금리를 3.5%, 4.5%, 5.5%로 바꾸면 머천트 최소 가격은 124.5, 128.5, 132.4달러, 데이터센터 계약은 102.9, 107.2, 111.4달러다. 금리가 1%포인트 오르면 두 가격 모두 약 4달러 오르고, 두 가격의 차이는 21.0~21.6달러로 거의 변하지 않는다. 계약의 금융 효과는 금리 수준과 거의 무관하다.</p>
+<h3 id="p2-ms6">5. 실증 설계: PJM 용량가격 충격</h3>
+<h4>5.1 예측</h4>
+<p>모형이 맞다면 데이터센터 수요가 갑자기 커진 지역에서는 두 가지가 보여야 한다. 첫째, 장기계약을 맺을 구매자가 늘어 사업이 받아들일 수 있는 최소 가격이 내려가므로 새 사업의 계통연계 신청이 늘어난다. 둘째, 시간대별 공급이 가능한 저장 결합형 사업의 비중이 커진다.</p>
+<h4>5.2 설계</h4>
+<p>2024년 PJM 용량가격 급등을 데이터센터발 수요 충격으로 보고, PJM과 다른 계통(ERCOT, MISO, SPP, CAISO 등)을 충격 전후로 비교한다. 자료는 LBNL의 'Queued Up' 공개 자료로, 계통운영자별·연도별·전원별 계통연계 신청 건수와 용량을 담는다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>y</mi><mrow><mi>r</mi><mi>k</mi><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>α</mi><mrow><mi>r</mi><mi>k</mi></mrow></msub><mo>+</mo><msub><mi>λ</mi><mrow><mi>k</mi><mi>t</mi></mrow></msub><mo>+</mo><mi>β</mi><mo>⋅</mo><mi>P</mi><mi>J</mi><msub><mi>M</mi><mi>r</mi></msub><mo>⋅</mo><mi>P</mi><mi>o</mi><mi>s</mi><msub><mi>t</mi><mi>t</mi></msub><mo>⋅</mo><mi>S</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>g</mi><msub><mi>e</mi><mi>k</mi></msub><mo>+</mo><mi>γ</mi><mo>⋅</mo><mi>P</mi><mi>J</mi><msub><mi>M</mi><mi>r</mi></msub><mo>⋅</mo><mi>P</mi><mi>o</mi><mi>s</mi><msub><mi>t</mi><mi>t</mi></msub><mo>+</mo><msub><mi>ε</mi><mrow><mi>r</mi><mi>k</mi><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">y_{rkt} = \alpha_{rk} + \lambda_{kt} + \beta \cdot PJM_r \cdot Post_t \cdot Storage_k + \gamma \cdot PJM_r \cdot Post_t + \varepsilon_{rkt}</annotation></semantics></math></span></div>
+<p>y는 계통 r, 전원 k(저장 결합형, 태양광 단독, 풍력, 가스), 연도 t의 신청 용량(로그)이다. Post는 2024년 이후다. β는 PJM에서 저장 결합형 신청이 다른 계통·다른 전원보다 얼마나 더 늘었는지를 본다. 연도별 효과를 따로 추정해 2024년 이전에 차이가 없었는지 확인한다.</p>
+<h4>5.3 식별의 약점</h4>
+<p>PJM은 2023년부터 계통연계 절차를 개편해 신청 접수를 한동안 멈췄다 [확인 필요]. 이 개편은 신청 건수를 직접 바꾸므로 γ는 해석할 수 없다. β는 전원 간 비교로 개편의 공통 효과를 제거하지만, 개편이 저장 결합형에 다르게 작용했다면 여전히 편의가 남는다. 또한 신청은 착공이 아니라서, 신청이 늘었다는 것이 사업이 금융을 얻었다는 뜻은 아니다. 다음 판에서는 EIA-860M의 착공 자료를 더해 신청에서 착공으로 넘어간 비율을 비교한다.</p>
+<h3 id="p2-ms7">6. 논의와 결론</h3>
+<h4>6.1 협상에 주는 함의</h4>
+<p>최소 가격은 사업이 받아들일 수 있는 가격의 하한이지 실제 계약가격이 아니다. 데이터센터가 내려는 가격이 하한보다 높으면 그 차이는 사업주와 구매자가 나눈다. 데이터센터 수요가 몰려 전력이 부족한 지역에서는 사업주가 더 많이 가져가고, 공급이 넉넉한 지역에서는 구매자가 더 많이 가져간다. 이 글의 표 4는 그 협상의 바닥을 보여준다.</p>
+<h4>6.2 정책금융과의 관계</h4>
+<p>논문1은 정책금융이 금리와 만기를 바꿔 대출을 늘리는 경우를 보았다. 이 글은 계약이 DSCR 목표와 스프레드를 바꿔 대출을 늘리는 경우를 본다. 둘은 같은 대출 규모 식의 다른 항을 움직인다. 좋은 계약을 가진 사업은 상업 대출만으로도 충분히 빌릴 수 있으므로, 정책금융이 추가적일 가능성은 머천트나 부분 계약 사업에서 더 크다.</p>
+<h4>6.3 한계</h4>
+<p>계약 유형별 금융 조건이 호주 설문값이다. 데이터센터 계약의 조건은 설문에 없어 가정한 값이다. 비용·공급량 가정도 설명용이고, 시간대별 물량을 맞추지 못했을 때의 벌칙이나 대체 전력 구입 비용은 넣지 않았다. 실제 24/7 계약에서는 이 비용이 사업주에게 남는 위험이 될 수 있다.</p>
+<h4>6.4 결론</h4>
+<p>데이터센터 계약은 같은 태양광·ESS 사업의 최소 가격을 머천트보다 MWh당 21.3달러(17%) 낮추고 부채비율을 16%포인트 높인다. 차이의 절반 이상은 지분 투자자가 낮은 수익률을 받아들이는 데서 온다. 데이터센터 계약의 금융 효과는 정부 차액계약에 가깝다. 다음 판은 미국 시장의 계약별 금융 조건으로 표 3을 바꾸고, 5절의 PJM 비교를 실제 자료로 추정한다.</p>
+<h3 id="p2-ms8">참고문헌</h3>
+<p>Gohdes, N., &amp; Simshauser, P. (2022). Renewable entry costs, project finance and the role of revenue quality in Australia's National Electricity Market. Energy Economics, 114, 106312.</p>
+<p>Kay, [이름 확인 필요], Reaser, [이름 확인 필요], &amp; Taylor, [이름 확인 필요] (2026). Processing power: The effect of data centers on wholesale electricity markets. NBER 학회 발표 논문.</p>
+<p>LevelTen Energy (2026). North American PPA Price Index, Q3 2026.</p>
+<p>Modo Energy (2025). The state of battery offtake and tolling agreements in ERCOT; How to price a BESS tolling agreement. 업계 리서치.</p>
+<p>Ricks, W., &amp; Jenkins, J. D. (2024). The influence of demand-side data granularity on the efficacy of 24/7 carbon-free electricity procurement. Princeton ZERO Lab.</p>
+<p>Riepin, I., &amp; Brown, T. (2024). On the means, costs, and system-level impacts of 24/7 carbon-free energy procurement. Energy Strategy Reviews, 54, 101488.</p>
+<p>Shehabi, A., Smith, S. J., Hubbard, A., Newkirk, A., et al. (2024). 2024 United States Data Center Energy Usage Report. LBNL-2001637.</p>
+<h3 id="p2-ms9">부록. 재현 코드</h3>
+<p>model.py(약 80줄) 하나가 표 4를 계산해 results.json으로 저장한다. 최소 가격은 MWh당 10~300달러 구간에서 지분 IRR과 요구수익률의 차가 0이 되는 점을 브렌트 방법으로 찾는다. 섀플리 분해는 세 조건을 바꾸는 여섯 가지 순서마다 각 조건의 한계 효과를 구해 평균했다.</p></div>
+<h2 id="p2-0">논문2 한눈에 — 데이터센터 계약은 대출을 얼마나 늘리는가</h2>
 <div class="tl">
 <div class="tl-i past"><b>2021</b><span>한국 K-RE100, 직접 PPA 법 통과</span></div>
 <div class="tl-i"><b>2022.4</b><span>일본 FIP 도입</span></div>
@@ -1433,7 +2105,207 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p>K-RE100 1년 동안 74개사가 가입했고, 녹색프리미엄·REC·PPA 등 수단별 참여를 정리했다.</p>
 <p><strong>다시 보면</strong> 한국 PPA의 출발점 숫자다. 이후 변화(직접 PPA 시행, 요금 인상)를 18번과 함께 시계열로 놓는다.</p>
 </article>
-<article class="pane" data-tab="p3"><h2 id="p3-0">논문3 한눈에 — 막혔다 풀리면 되돌아가는가</h2>
+<article class="pane" data-tab="p3"><h2 id="p3-ms">원고 v1 전문 — 막혔다 풀리면 되돌아가는가: 2019년 일본 수출규제와 2023년 해제가 한국 반도체 소재 수입에 남긴 효과 <span class="new">2026-12-06 추가</span></h2>
+<p class="src">Does Sourcing Return When Controls Are Lifted? Japan&#x27;s 2019 Export Controls, the 2023 Reversal and Korea&#x27;s Semiconductor Materials Imports<br>REPF·대학원 폴더의 Claude 문서와 같은 내용이다(선행연구 브리핑·집필메모 탭은 문서에만 있다). [확인 필요] 표시는 원문 확인 전 항목이다.</p>
+<div class="ms"><h3 id="p3-ms1">초록</h3>
+<p>일본은 2019년 7월 불화수소, 포토레지스트, 불화폴리이미드 세 품목의 한국 수출을 개별허가로 바꾸었고, 2023년 3월과 6월에 걸쳐 이 규제와 화이트리스트 제외를 풀었다 [날짜 확인 필요]. 규제 도입의 효과는 여러 연구가 다뤘지만, 규제가 풀린 뒤 한국이 다시 일본산으로 돌아갔는지는 이번 문헌 조사에서 다룬 연구를 찾지 못했다. 이 논문은 같은 품목이 막혔다가 풀린 두 번의 충격을 이용해, 일시적인 공급 차단이 조달처를 영구적으로 바꾸는지 묻는다.</p>
+<p>관세청 수출입무역통계의 HS 10단위 품목 × 국가 × 월 수입 자료(2015~2026년)로 '규제 품목 × 일본산 × 기간'의 삼중차분 사건연구를 추정하고, 일본산 불화수소는 합성통제법으로 따로 확인한다. 가설은 품목의 기술 격차에 따라 결과가 다르다는 것이다. 기술 격차가 작아 국산과 대만산으로 대체된 불화수소는 해제 뒤에도 일본산 비중이 규제 전으로 돌아가지 않고, 처음부터 수입이 크게 줄지 않은 포토레지스트는 변화가 없을 것이다. 이번 판은 연구 설계와 분석 코드까지이며, 코드는 정답을 아는 가짜 자료로 점검했다. 실제 추정은 자료를 받은 뒤 한다.</p>
+<p>키워드: 수출통제, 공급망, 조달처 전환, 이력효과, 삼중차분, 합성통제, 반도체 소재</p>
+<p>Abstract. In July 2019 Japan moved three semiconductor materials (hydrogen fluoride, photoresist and fluorinated polyimide) to case-by-case licensing for Korea, and in 2023 it lifted the measure. The effects of the introduction are well studied; whether Korean sourcing returned to Japan after the lifting is not. Using monthly HS10 product-by-country import data from 2015 to 2026, I estimate a triple-difference event study (controlled product × Japanese origin × time) with two shocks, introduction and removal, and check hydrogen fluoride with a synthetic control. I expect persistence to depend on the technology gap: hydrogen fluoride, which was replaced by domestic and Taiwanese supply, should not return to its pre-2019 Japanese share, while photoresist, whose imports barely fell, should show little change. This version sets out the design and code, verified on simulated data; estimation awaits the data.</p>
+<h3 id="p3-ms2">1. 서론</h3>
+<p>공급이 갑자기 막히면 구매자는 다른 공급자를 찾거나 직접 만든다. 그런데 차단이 풀리면 어떻게 되는가. 새 공급자와 계약을 맺고 공정 인증을 다시 받고 생산 설비를 늘리는 데 든 비용은 되돌릴 수 없다. 그래서 차단이 풀려도 구매자가 원래 공급자로 돌아가지 않을 수 있다. 반대로 원래 공급자의 품질이나 가격이 확실히 낫다면 돌아갈 것이다. 이 논문은 이 질문을 2019년 일본의 대한국 수출규제와 2023년 해제로 답한다.</p>
+<p>이 사례는 두 가지 점에서 드물다. 첫째, 같은 품목이 막혔다가 풀렸다. 도입과 해제를 한 자료에서 볼 수 있어서 '일시적 차단이 영구적 변화를 남기는가'를 직접 시험할 수 있다. 둘째, 세 품목의 기술 난도가 다르다. 고순도 불화수소는 한국·대만·중국 기업도 만들 수 있는 반면, EUV용 포토레지스트는 일본 기업이 대부분을 공급한다. 그래서 품목별로 결과가 다르다면 그 차이를 기술 격차로 설명할 수 있다.</p>
+<p>가장 가까운 논문은 牧岡·張(Makioka and Zhang, 2024)이다. 이 논문은 일본 수출 통계로 규제 뒤 불화수소의 대한국 수출이 약 88% 줄었고 나머지 두 품목은 줄지 않았음을 보였다. 자료는 2021년 5월에서 끝난다. 이 논문은 같은 설계를 한국 수입 자료로 2026년까지 늘리고, 해제를 두 번째 충격으로 넣는다. 한국 수입 자료를 쓰면 일본산이 줄어든 만큼 어느 나라 수입이 늘었는지도 볼 수 있다.</p>
+<p>기여는 세 가지다. 첫째, 수출통제 해제의 효과를 추정한다. 둘째, 일시적 무역 차단이 산업을 남긴다는 Juhász(2018)의 결과를 현대 소재 공급망에서 시험한다. 셋째, 지속성이 품목의 기술 격차에 따라 다른지 보인다.</p>
+<p>단, 고려대 국제대학원 석사논문(2025)이 같은 세 품목의 한국 수입을 분석했다. 그 논문이 해제를 다뤘다면 이 논문의 질문은 '품목별 기술 난도에 따른 지속성 차이'로 좁혀야 한다 [확인 필요].</p>
+<h3 id="p3-ms3">2. 제도적 배경</h3>
+<h4>2.1 주요 일지</h4>
+<p>표 1. 규제와 해제의 주요 일지 [각 날짜는 관보·보도자료로 확인 필요]</p>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>사건</th>
+<th>이 논문에서의 역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2019. 7. 4</td>
+<td>일본, 세 품목 대한국 수출을 포괄허가에서 개별허가로 변경</td>
+<td>첫 번째 충격(도입)</td>
+</tr>
+<tr>
+<td>2019. 8. 28</td>
+<td>일본, 한국을 수출우대국(화이트리스트)에서 제외 시행</td>
+<td>도입 충격의 확대</td>
+</tr>
+<tr>
+<td>2019. 8</td>
+<td>한국, 소재·부품·장비 경쟁력 강화 대책 발표</td>
+<td>국산화 지원(동시 발생 요인)</td>
+</tr>
+<tr>
+<td>2023. 3</td>
+<td>한일 정상회담 뒤 일본, 세 품목 규제 해제</td>
+<td>두 번째 충격(해제)</td>
+</tr>
+<tr>
+<td>2023. 4~7</td>
+<td>양국 화이트리스트 복원(한국 4월, 일본 6월 결정·7월 시행)</td>
+<td>해제 충격의 완결</td>
+</tr>
+</tbody>
+</table>
+<h4>2.2 세 품목</h4>
+<p>불화수소는 반도체 식각과 세정에 쓰는 기체·액체다. 고순도 제품은 일본 기업이 주로 공급했지만, 한국 기업들이 규제 뒤 생산을 늘렸고 대만·중국산 수입도 늘었다. 포토레지스트는 노광 공정에서 회로 모양을 새기는 감광액이며, 최첨단 제품은 일본 기업의 점유율이 매우 높다. 불화폴리이미드는 폴더블 디스플레이 기판에 쓰는 필름이다. 牧岡·張(2024)에 따르면 규제 뒤 일본의 대한국 수출은 불화수소만 크게 줄었다. 일본 정부가 나머지 두 품목에는 비교적 빨리 개별허가를 내주었기 때문으로 해석된다.</p>
+<h4>2.3 해제 뒤 보도가 갈린다</h4>
+<p>해제 뒤 한 해 만에 일본산 불화수소 수입이 165% 늘었다는 보도(서울신문, 2024)와, 한국 시장에서 일본 소재의 점유율이 회복되지 않았다는 보도(아시아경제, 2024)가 함께 있다. 두 보도는 모순이 아닐 수 있다. 규제 중 매우 낮아진 수준에서는 165% 증가도 규제 전 수준에 못 미칠 수 있다. 이 논문은 증가율이 아니라 규제 전 수준 대비 회복률과 대조 품목 대비 차이로 이 질문을 가른다.</p>
+<h3 id="p3-ms4">3. 선행연구와 가설</h3>
+<h4>3.1 세 갈래의 문헌</h4>
+<p>첫째는 2019년 규제 자체를 다룬 연구다. 牧岡·張(2024)은 일본 수출 자료로 품목별 효과를, 白·早川·朴(Baek, Hayakawa and Park, 2026)은 한국 기업이 연구개발보다 설비 확대로 대응했음을, Jeong(2024)은 국산 불화수소가 일본산을 대체한 효과를 보였다. 문현린·김지영(2024)은 규제가 한국 반도체에 큰 타격을 주지 못했지만 고순도 소재의 일본 의존은 남았다고 본다. 구민교(Koo, 2025)는 소부장 국산화 정책을 산업정책 관점에서 비판적으로 평가했다.</p>
+<p>둘째는 다른 나라의 수출통제·제재 연구다. Liu et al.(2025)은 미국 수출통제를 받은 중국 기업이 혁신을 늘렸음을, Crosignani et al.(2024)은 통제를 건 쪽 기업도 고객을 잃고 3년 뒤에도 회복하지 못했음을, Egorov et al.(2025)은 러시아 제재에서 우회 수입이 효과의 절반가량을 상쇄했음을 보였다.</p>
+<p>셋째는 일시적 충격의 지속성에 대한 연구다. Juhász(2018)는 나폴레옹 대륙봉쇄로 더 많이 막힌 프랑스 지역이 기계식 면방적을 더 많이 도입하고 봉쇄가 끝난 뒤에도 그 산업을 유지했음을 보였다.</p>
+<h4>3.2 가설</h4>
+<p>구매자가 공급자를 바꾸는 데는 되돌릴 수 없는 비용이 든다. 반도체 공정에서는 새 소재를 쓰려면 수개월의 품질 검증이 필요하다. 한 번 검증을 끝낸 국산·대만산 소재가 품질과 가격에서 일본산과 비슷하다면, 해제 뒤 일본산으로 돌아갈 이유가 적다. 반대로 일본산만 낼 수 있는 성능이 있다면 해제 뒤 일본산으로 돌아간다.</p>
+<p>가설 1. 불화수소의 일본산 수입은 규제 중 크게 줄고, 해제 뒤 일부 회복되지만 규제 전 수준에 미치지 못한다(부분 지속).</p>
+<p>가설 2. 포토레지스트의 일본산 수입은 규제 중에도 해제 뒤에도 크게 변하지 않는다.</p>
+<p>가설 3. 불화수소에서 일본산이 줄어든 만큼 대만·중국산 수입과 국내 생산이 늘고, 해제 뒤에도 그 비중이 유지된다.</p>
+<p>국내 생산은 수입 자료에 나타나지 않으므로, 가설 3의 국내 생산 부분은 광업제조업조사의 품목별 생산 자료로 보완한다 [자료 가용성 확인 필요].</p>
+<h3 id="p3-ms5">4. 자료</h3>
+<p>주 자료는 관세청 수출입무역통계(또는 한국무역협회 K-stat)의 HS 10단위 품목 × 상대국 × 월별 수입액(미국 달러)과 수입 중량이다. 기간은 2015년 1월부터 2026년 10월까지 142개월로, 도입 전 54개월, 규제 중 약 44개월, 해제 뒤 약 44개월을 담는다.</p>
+<p>표 2. 표본 구성</p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>처치 품목</td>
+<td>불화수소, 포토레지스트, 불화폴리이미드에 해당하는 HS 10단위 코드 [코드 확인 필요]</td>
+</tr>
+<tr>
+<td>대조 품목</td>
+<td>같은 HS 류(28·29·37·38·39류)에서 규제되지 않은 반도체 공정용 화학품</td>
+</tr>
+<tr>
+<td>상대국</td>
+<td>일본(처치), 대만·중국·미국·독일 등(비교)</td>
+</tr>
+<tr>
+<td>결과 변수</td>
+<td>로그 수입액 ln(1+수입액), 일본산 점유율, 단가(수입액/중량)</td>
+</tr>
+</tbody>
+</table>
+<p>품목을 HS 10단위로 보는 이유는 규제가 특정 순도·용도의 제품에만 걸렸기 때문이다. 예를 들어 불화수소 HS 코드에는 반도체용 고순도와 일반 공업용이 섞여 있을 수 있다. 그렇다면 추정치는 실제 효과를 작게 잡는다. 단가가 갑자기 바뀐 품목은 구성이 바뀐 것으로 보고 따로 표시한다.</p>
+<p>모두 공개 통계다. 저자가 일하는 기관의 내부 자료는 쓰지 않는다.</p>
+<h3 id="p3-ms6">5. 실증 전략</h3>
+<h4>5.1 삼중차분 사건연구</h4>
+<p>비교는 세 층이다. 규제 품목과 비규제 품목, 일본산과 다른 나라산, 규제 전과 후다. 두 층만 쓰면 반도체 경기나 환율처럼 같은 시기에 모든 일본산 또는 모든 화학품에 영향을 준 요인을 규제 효과로 오인할 수 있다. 세 층을 쓰면 그런 요인은 고정효과로 제거된다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>y</mi><mrow><mi>i</mi><mi>c</mi><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>α</mi><mrow><mi>i</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>δ</mi><mrow><mi>i</mi><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>μ</mi><mrow><mi>c</mi><mi>t</mi></mrow></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>q</mi><mo mathvariant="normal">≠</mo><mo>−</mo><mn>1</mn></mrow></munder><msub><mi>β</mi><mi>q</mi></msub><mo>⋅</mo><mn mathvariant="bold">1</mn><mo stretchy="false">[</mo><mtext>half</mtext><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><mtext>half</mtext><mo stretchy="false">(</mo><msub><mi>T</mi><mn>0</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mi>q</mi><mo stretchy="false">]</mo><mo>⋅</mo><mi>T</mi><mi>r</mi><mi>e</mi><mi>a</mi><msub><mi>t</mi><mi>i</mi></msub><mo>⋅</mo><mi>J</mi><msub><mi>P</mi><mi>c</mi></msub><mo>+</mo><msub><mi>ε</mi><mrow><mi>i</mi><mi>c</mi><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">y_{ict} = \alpha_{ic} + \delta_{it} + \mu_{ct} + \sum_{q \ne -1} \beta_q \cdot \mathbf{1}[\text{half}(t) - \text{half}(T_0) = q] \cdot Treat_i \cdot JP_c + \varepsilon_{ict}</annotation></semantics></math></span></div>
+<p>y는 품목 i, 상대국 c, 월 t의 로그 수입액이다. α는 품목×국가 고정효과(품목마다 나라별 평소 수준), δ는 품목×월 고정효과(한 품목의 전체 수요 변화), μ는 국가×월 고정효과(일본산 전체의 변화)다. β<sub>q</sub>는 도입 시점 T₀(2019년 7월) 기준 q번째 반기의 효과다. 기준은 도입 직전 반기(q = −1)다. 해제 효과는 2023년 상반기 이후의 β<sub>q</sub> 경로가 보여준다. 해제 뒤 β<sub>q</sub>가 0으로 돌아가면 완전히 되돌아간 것이고, 규제 중 수준에 머물면 변화가 지속된 것이다.</p>
+<p>이 글의 핵심 수치는 회복률이다.</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><msub><mover accent="true"><mi>β</mi><mo>ˉ</mo></mover><mtext>after</mtext></msub><mo>−</mo><msub><mover accent="true"><mi>β</mi><mo>ˉ</mo></mover><mtext>during</mtext></msub></mrow><mrow><mn>0</mn><mo>−</mo><msub><mover accent="true"><mi>β</mi><mo>ˉ</mo></mover><mtext>during</mtext></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">R = \frac{\bar{\beta}_{\text{after}} - \bar{\beta}_{\text{during}}}{0 - \bar{\beta}_{\text{during}}}</annotation></semantics></math></span></div>
+<p>R = 1이면 규제 전으로 완전히 돌아간 것이고, R = 0이면 전혀 돌아가지 않은 것이다. 세 품목을 합치면 효과가 없는 품목이 평균을 끌어내리므로, 품목별로 따로 추정한다.</p>
+<h4>5.2 추정상의 문제</h4>
+<p>첫째, 처치 품목이 세 개뿐이어서 품목 군집 표준오차는 신뢰하기 어렵다. 와일드 클러스터 부트스트랩과 패널 순열 검정(대조 품목을 가짜 처치 품목으로 바꿔 같은 크기의 효과가 얼마나 자주 나오는지 보는 방법)으로 다시 확인한다. 둘째, 처치 시점이 모든 품목에 같아서 Callaway and Sant'Anna(2021)가 지적한 시점이 엇갈리는 이중차분의 문제는 생기지 않는다. 셋째, 도입 전 추세가 조금 어긋났을 때 결론이 얼마나 버티는지 Rambachan and Roth(2023)의 방법으로 보인다.</p>
+<h4>5.3 불화수소 합성통제</h4>
+<p>불화수소는 규제 효과가 가장 커서 따로 본다. 일본산 비규제 화학품 수입을 비음수 가중치로 섞어 도입 전 일본산 불화수소 수입을 가장 잘 재현하는 가상의 품목을 만든다. 그 가상 품목과 실제 값의 차이가 규제 중과 해제 뒤에 얼마인지 본다.</p>
+<h4>5.4 강건성 검정</h4>
+<p>(1) 화이트리스트 제외(2019년 8월)와 복원(2023년 7월)을 충격 시점으로 바꾼다. (2) 수입 중량과 단가를 결과 변수로 쓴다. (3) 대만·싱가포르·말레이시아산 수입이 늘었다면, 일본 기업의 해외 공장을 거친 우회인지 확인한다(Egorov et al., 2025의 문제의식). (4) 반도체 경기를 통제하기 위해 반도체 수출액과의 상호작용을 넣는다.</p>
+<h3 id="p3-ms7">6. 코드 점검과 해석 계획</h3>
+<h4>6.1 가짜 자료로 한 점검</h4>
+<p>분석 코드(analysis.py)가 정확한지 확인하려고, 정답을 아는 가짜 자료를 만들어 넣었다. 품목 23개(처치 3개, 대조 20개) × 국가 5개 × 142개월이고, 일본산 불화수소만 규제 중 로그 수입액이 1.5 낮아지고 해제 뒤에는 0.8 낮은 상태로 두었다. 나머지 두 처치 품목에는 효과가 없다. 참 회복률은 (1.5 − 0.8)/1.5 = 0.47이다.</p>
+<p>표 3. 가짜 자료에서의 코드 점검 결과(실제 결과 아님)</p>
+<table>
+<thead>
+<tr>
+<th>방법</th>
+<th>규제 중</th>
+<th>해제 뒤</th>
+<th>회복률 R</th>
+<th>참값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼중차분(세 품목 합침)</td>
+<td>−0.57</td>
+<td>−0.29</td>
+<td>0.50</td>
+<td>−0.50 / −0.27 / 0.47</td>
+</tr>
+<tr>
+<td>불화수소 합성통제</td>
+<td>−1.37</td>
+<td>−0.67</td>
+<td>0.51</td>
+<td>−1.5 / −0.8 / 0.47</td>
+</tr>
+</tbody>
+</table>
+<p>주: 삼중차분의 규제 중·해제 뒤 값은 반기별 β<sub>q</sub>의 평균(규제 중 q = 0~6, 해제 뒤 q = 8~14). 세 품목을 합치면 효과가 3분의 1로 희석된다는 점도 확인됐다. 품목 군집 표준오차는 0.2~0.45로 커서, 처치 품목이 적을 때 추론이 약하다는 5.2절의 우려를 보여준다.</p>
+<p>두 방법 모두 참값을 가깝게 되찾았다. 이 점검은 코드가 설계대로 작동한다는 뜻일 뿐 실제 결과가 아니다.</p>
+<h4>6.2 결과를 어떻게 읽을지</h4>
+<p>실제 자료에서 불화수소의 R이 0과 1 사이에 있고 포토레지스트의 규제 중 효과가 0에 가깝다면 가설 1·2가 맞다. 불화수소의 R이 1에 가깝다면 한국은 규제가 풀리자 일본산으로 돌아간 것이고, 대체는 일시적이었다는 뜻이다. 어느 쪽이든 정책적으로 의미가 있다. R이 작다면 소부장 국산화가 규제 뒤에도 남는 변화를 만들었다는 근거가 되고, R이 크다면 국산화는 위기 대응이었을 뿐 조달 구조를 바꾸지 못했다는 뜻이다.</p>
+<h3 id="p3-ms8">7. 일정과 자료 요청</h3>
+<p>표 4. 다음 단계</p>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th>할 일</th>
+<th>필요한 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>고려대 석사논문 원문 확인, 질문 확정</td>
+<td>dCollection 원문</td>
+</tr>
+<tr>
+<td>2</td>
+<td>세 품목 HS 10단위 코드 확정</td>
+<td>관세청 품목분류표, 牧岡·張(2024) 부록</td>
+</tr>
+<tr>
+<td>3</td>
+<td>자료 내려받기</td>
+<td>K-stat 또는 관세청: HS10 × 국가 × 월 수입액·중량, 2015.1~2026.10</td>
+</tr>
+<tr>
+<td>4</td>
+<td>analysis.py 실행, 품목별 추정</td>
+<td>위 CSV</td>
+</tr>
+<tr>
+<td>5</td>
+<td>강건성 검정과 지도교수 면담</td>
+<td>대조 품목 범위 결정</td>
+</tr>
+</tbody>
+</table>
+<h3 id="p3-ms9">참고문헌</h3>
+<p>Baek, Y., Hayakawa, K., &amp; Park, D. (2026). Firm responses to export controls: Evidence from the Japan–Korea trade dispute. IDE Discussion Paper 991.</p>
+<p>Callaway, B., &amp; Sant'Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. Journal of Econometrics, 225(2), 200–230.</p>
+<p>Crosignani, M., Han, L., Macchiavelli, M., &amp; Silva, A. F. (2024). Geopolitical risk and decoupling: Evidence from U.S. export controls. Federal Reserve Bank of New York Staff Report 1096.</p>
+<p>Egorov, G., Korovkin, V., Makarin, A., &amp; Nigmatulina, D. (2025). Trade sanctions. UPF Economics Working Paper 1920.</p>
+<p>Jeong, [이름 확인 필요] (2024). The effects of Japan's 2019 export control measures on South Korea's domestic production of hydrogen fluoride. 慶應義塾大 학생 독립연구.</p>
+<p>Juhász, R. (2018). Temporary protection and technology adoption: Evidence from the Napoleonic blockade. American Economic Review, 108(11), 3339–3376.</p>
+<p>Koo, M. G. (2025). Securitizing high-technology industries: South Korea–Japan dispute over materials–parts–equipment products. Business and Politics, 27(4), 504–520.</p>
+<p>Liu, [이름 확인 필요], Liu, [이름 확인 필요], Makarin, A., &amp; Wen, [이름 확인 필요] (2025). Export controls and innovation in sanctioned countries. CEPR Discussion Paper 20690.</p>
+<p>Makioka, R., &amp; Zhang, H. (2024). The impact of export controls on international trade: Evidence from the Japan–Korea trade dispute in the semiconductor industry. Journal of the Japanese and International Economies [권·쪽 확인 필요].</p>
+<p>Rambachan, A., &amp; Roth, J. (2023). A more credible approach to parallel trends. Review of Economic Studies, 90(5), 2555–2591.</p>
+<p>문현린·김지영 (2024). 글로벌 공급망 고도화 시대에 있어 수출규제의 의미. 『비교일본학』, 62, 29–59.</p>
+<p>(저자 확인 필요) (2025). The impact of Japan's 2019 export restrictions on South Korea's semiconductor imports. 고려대학교 국제대학원 석사학위논문.</p>
+<h3 id="p3-ms10">부록. 분석 코드</h3>
+<p>analysis.py 하나에 일본산 점유율 계산, 불화수소 합성통제, 삼중차분 사건연구가 들어 있다. 고정효과 세 개는 번갈아 빼는 방법(alternating projections)으로 제거하고, 표준오차는 품목으로 군집한다. CSV 하나를 넣으면 표 3과 같은 형식의 결과가 나온다.</p></div>
+<h2 id="p3-0">논문3 한눈에 — 막혔다 풀리면 되돌아가는가</h2>
 <div class="tl">
 <div class="tl-i past"><b>2007</b><span>미국 대중국 이중용도 통제(China Rule)</span></div>
 <div class="tl-i key"><b>2019.7.4</b><span>일본, 3개 품목 개별허가</span></div>
@@ -1597,7 +2469,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
   // 현재 읽는 섹션 표시
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;
     document.querySelectorAll('.toc a').forEach(a=>a.classList.toggle('cur',a.dataset.go===en.target.id))}),{rootMargin:'-90px 0px -70% 0px'});
-  document.querySelectorAll('.pane h2[id]').forEach(h=>io.observe(h));
+  document.querySelectorAll('.pane h2[id],.pane h3[id]').forEach(h=>io.observe(h));
   addEventListener('hashchange',()=>show(location.hash.slice(1)));
   show(location.hash.slice(1));
 }
