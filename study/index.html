@@ -31,7 +31,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Schibsted G
 .tabs button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 </style>
 <header class="top">
-<h1>영어 발표·IRA·논문 공부 노트<span class="meta">업데이트 2026-12-06</span></h1>
+<h1>영어 발표·IRA·논문 공부 노트<span class="meta">업데이트 2026-12-08</span></h1>
 <div class="tabs" role="tablist"><button data-tab="notes">영어 발표 연습 노트</button><button data-tab="research">IRA 리서치 메모</button><button data-tab="p1">논문1 정책금융 추가성</button><button data-tab="p2">논문2 데이터센터 계약</button><button data-tab="p3">논문3 석사논문</button></div>
 </header>
 <style>
@@ -44,6 +44,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Schibsted G
 .ms .eq{overflow-x:auto;margin:12px 0}
 .toc a.sub{padding-left:14px;font-size:13px;opacity:.85}
 .toc a.msl{font-weight:600;color:#c0392b}
+.upd,.upd td,.upd th,.upd strong,.upd .hc{color:#c0392b}
+.upd th{border-bottom-color:#c0392b}
+.upd .note{font-size:13.5px;font-weight:700;margin:0 0 4px}
+.toc a.updl{color:#c0392b}
 </style>
 
 
@@ -101,7 +105,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 @media(max-width:600px){.design td:first-child{width:auto;white-space:normal}}
 </style>
 <main class="wrap">
-<aside><nav class="toc" data-tab="notes"><a href="#" data-go="use">사용법</a><a href="#" data-go="t1">강의 대본 1</a><a href="#" data-go="t2">강의 대본 2</a><a href="#" data-go="t3">강의 대본 3</a><a href="#" data-go="t4">강의 대본 4</a><a href="#" data-go="sum-obbba">정리</a><a href="#" data-go="devices">발표 연결 장치 13가지</a><a href="#" data-go="s1">연습 스크립트 1</a><a href="#" data-go="s2">연습 스크립트 2</a><a href="#" data-go="s3">연습 스크립트 3</a><a href="#" data-go="s4">연습 스크립트 4</a><a href="#" data-go="tone">협력국·MDB 앞에서는 톤 조절이 필요하다</a></nav><nav class="toc" data-tab="research"><a href="#" data-go="r-sum">요지</a><a href="#" data-go="r-prov">IRA 속 산업정책·노동 조항</a><a href="#" data-go="r-left">진보 진영의 논리</a><a href="#" data-go="r-crit">비판과 반론</a><a href="#" data-go="r-obbba">OBBBA(2025.7.4) 이후 남은 것과 사라진 것</a><a href="#" data-go="r-evid">실증 근거</a><a href="#" data-go="r-paper">내 논문과 연결할 지점</a><a href="#" data-go="r-src">출처</a></nav><nav class="toc" data-tab="p1"><a href="#" data-go="p1-ms" class="msl">원고 v6 전문</a><a href="#" data-go="p1-ms1" class="sub">국문초록</a><a href="#" data-go="p1-ms2" class="sub">Abstract</a><a href="#" data-go="p1-ms3" class="sub">Ⅰ. 들어가며</a><a href="#" data-go="p1-ms4" class="sub">Ⅱ. 제도와 문제</a><a href="#" data-go="p1-ms5" class="sub">Ⅲ. 분석틀</a><a href="#" data-go="p1-ms6" class="sub">Ⅳ. 모형과 가정</a><a href="#" data-go="p1-ms7" class="sub">Ⅴ. 결과</a><a href="#" data-go="p1-ms8" class="sub">Ⅵ. 반론과 한계</a><a href="#" data-go="p1-ms9" class="sub">Ⅶ. 자료로 확인할 방법</a><a href="#" data-go="p1-ms10" class="sub">Ⅷ. 정책금융의 조건 설계</a><a href="#" data-go="p1-ms11" class="sub">Ⅸ. 나가며</a><a href="#" data-go="p1-ms12" class="sub">참고문헌</a><a href="#" data-go="p1-ms13" class="sub">부록. 모형 수식과 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p1-0">논문1 한눈에</a><span class="grp">미국</span><a href="#" data-go="p1-1">1. Kabir 외</a><a href="#" data-go="p1-2">2. Bistline·Watten</a><a href="#" data-go="p1-3">3. Balkir</a><a href="#" data-go="p1-4">4. Bistline 외</a><a href="#" data-go="p1-5">5. Aldy</a><a href="#" data-go="p1-6">6. Modo Energy</a><a href="#" data-go="p1-7">7. Lala</a><span class="grp">유럽·국제기구</span><a href="#" data-go="p1-8">8. Waidelich·Krug·Steffen</a><a href="#" data-go="p1-9">9. Waidelich·Steffen</a><a href="#" data-go="p1-10">10. Geddes 외</a><a href="#" data-go="p1-11">11. Egli 외</a><a href="#" data-go="p1-12">12. Felbermayr·Yalcin</a><a href="#" data-go="p1-13">13. Gabor</a><a href="#" data-go="p1-14">14. Broccolini 외</a><span class="grp">일본</span><a href="#" data-go="p1-15">15. 植杉·内田·水杉</a><a href="#" data-go="p1-16">16. 宮川 외</a><a href="#" data-go="p1-17">17. 村上義昭</a><span class="grp">한국</span><a href="#" data-go="p1-18">18. 김현욱</a><a href="#" data-go="p1-19">19. 이장욱</a><a href="#" data-go="p1-20">20. 송정석 외</a></nav><nav class="toc" data-tab="p2"><a href="#" data-go="p2-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p2-ms1" class="sub">초록</a><a href="#" data-go="p2-ms2" class="sub">1. 서론</a><a href="#" data-go="p2-ms3" class="sub">2. 배경</a><a href="#" data-go="p2-ms4" class="sub">3. 모형과 가정</a><a href="#" data-go="p2-ms5" class="sub">4. 결과</a><a href="#" data-go="p2-ms6" class="sub">5. 실증 설계: PJM 용량가격 충격</a><a href="#" data-go="p2-ms7" class="sub">6. 논의와 결론</a><a href="#" data-go="p2-ms8" class="sub">참고문헌</a><a href="#" data-go="p2-ms9" class="sub">부록. 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p2-0">논문2 한눈에</a><span class="grp">미국</span><a href="#" data-go="p2-1">1. Shehabi 외</a><a href="#" data-go="p2-2">2. Kay·Reaser·Taylor</a><a href="#" data-go="p2-3">3. Wiser(LBNL)</a><a href="#" data-go="p2-4">4. Kobus 외</a><a href="#" data-go="p2-5">5. Ricks·Jenkins</a><a href="#" data-go="p2-6">6. Modo Energy</a><a href="#" data-go="p2-7">7. LevelTen</a><span class="grp">유럽</span><a href="#" data-go="p2-8">8. Gohdes·Simshauser</a><a href="#" data-go="p2-9">9. Simshauser</a><a href="#" data-go="p2-10">10. Riepin·Brown</a><a href="#" data-go="p2-11">11. Riepin·Brown·Zavala</a><a href="#" data-go="p2-12">12. Landy 외</a><a href="#" data-go="p2-13">13. Mili·Côté</a><a href="#" data-go="p2-14">14. Qorbanian 외</a><span class="grp">일본</span><a href="#" data-go="p2-15">15. 自然エネルギー財団</a><a href="#" data-go="p2-16">16. 資源エネルギー庁</a><a href="#" data-go="p2-17">17. KPMG FAS</a><span class="grp">한국</span><a href="#" data-go="p2-18">18. 윤여창(KDI)</a><a href="#" data-go="p2-19">19. 기후솔루션</a><a href="#" data-go="p2-20">20. POSRI</a></nav><nav class="toc" data-tab="p3"><a href="#" data-go="p3-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p3-ms1" class="sub">초록</a><a href="#" data-go="p3-ms2" class="sub">1. 서론</a><a href="#" data-go="p3-ms3" class="sub">2. 제도적 배경</a><a href="#" data-go="p3-ms4" class="sub">3. 선행연구와 가설</a><a href="#" data-go="p3-ms5" class="sub">4. 자료</a><a href="#" data-go="p3-ms6" class="sub">5. 실증 전략</a><a href="#" data-go="p3-ms7" class="sub">6. 코드 점검과 해석 계획</a><a href="#" data-go="p3-ms8" class="sub">7. 일정과 자료 요청</a><a href="#" data-go="p3-ms9" class="sub">참고문헌</a><a href="#" data-go="p3-ms10" class="sub">부록. 분석 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p3-0">논문3 한눈에</a><span class="grp">미국</span><a href="#" data-go="p3-1">1. Juhász</a><a href="#" data-go="p3-2">2. Liu·Liu·Makarin·Wen</a><a href="#" data-go="p3-3">3. Crosignani 외</a><a href="#" data-go="p3-4">4. Callaway·Sant'Anna</a><a href="#" data-go="p3-5">5. Rambachan·Roth</a><span class="grp">유럽</span><a href="#" data-go="p3-6">6. Egorov 외</a><a href="#" data-go="p3-7">7. Lukyanova·Zeynalov</a><span class="grp">일본</span><a href="#" data-go="p3-8">8. 牧岡·張</a><a href="#" data-go="p3-9">9. 白·早川·朴</a><a href="#" data-go="p3-10">10. Jeong(慶應)</a><span class="grp">한국</span><a href="#" data-go="p3-11">11. 고려대 석사논문</a><a href="#" data-go="p3-12">12. 문현린·김지영</a><a href="#" data-go="p3-13">13. 구민교</a><a href="#" data-go="p3-14">14. 한국생산관리학회지</a><a href="#" data-go="p3-15">15. KAIST 석사논문</a></nav></aside>
+<aside><nav class="toc" data-tab="notes"><a href="#" data-go="use">사용법</a><a href="#" data-go="t1">강의 대본 1</a><a href="#" data-go="t2">강의 대본 2</a><a href="#" data-go="t3">강의 대본 3</a><a href="#" data-go="t4">강의 대본 4</a><a href="#" data-go="sum-obbba">정리</a><a href="#" data-go="devices">발표 연결 장치 13가지</a><a href="#" data-go="s1">연습 스크립트 1</a><a href="#" data-go="s2">연습 스크립트 2</a><a href="#" data-go="s3">연습 스크립트 3</a><a href="#" data-go="s4">연습 스크립트 4</a><a href="#" data-go="tone">협력국·MDB 앞에서는 톤 조절이 필요하다</a></nav><nav class="toc" data-tab="research"><a href="#" data-go="r-sum">요지</a><a href="#" data-go="r-prov">IRA 속 산업정책·노동 조항</a><a href="#" data-go="r-left">진보 진영의 논리</a><a href="#" data-go="r-crit">비판과 반론</a><a href="#" data-go="r-obbba">OBBBA(2025.7.4) 이후 남은 것과 사라진 것</a><a href="#" data-go="r-evid">실증 근거</a><a href="#" data-go="r-paper">내 논문과 연결할 지점</a><a href="#" data-go="r-src">출처</a></nav><nav class="toc" data-tab="p1"><a href="#" data-go="p1-ms" class="msl">원고 v6 전문</a><a href="#" data-go="p1-ms1" class="sub">국문초록</a><a href="#" data-go="p1-ms2" class="sub">Abstract</a><a href="#" data-go="p1-ms3" class="sub">Ⅰ. 들어가며</a><a href="#" data-go="p1-ms4" class="sub">Ⅱ. 제도와 문제</a><a href="#" data-go="p1-ms5" class="sub">Ⅲ. 분석틀</a><a href="#" data-go="p1-ms6" class="sub">Ⅳ. 모형과 가정</a><a href="#" data-go="p1-ms7" class="sub">Ⅴ. 결과</a><a href="#" data-go="p1-ms8" class="sub">Ⅵ. 반론과 한계</a><a href="#" data-go="p1-ms9" class="sub">Ⅶ. 자료로 확인할 방법</a><a href="#" data-go="p1-ms10" class="sub">Ⅷ. 정책금융의 조건 설계</a><a href="#" data-go="p1-ms11" class="sub">Ⅸ. 나가며</a><a href="#" data-go="p1-ms12" class="sub">참고문헌</a><a href="#" data-go="p1-ms13" class="sub">부록. 모형 수식과 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p1-0">논문1 한눈에</a><span class="grp">미국</span><a href="#" data-go="p1-1">1. Kabir 외</a><a href="#" data-go="p1-2">2. Bistline·Watten</a><a href="#" data-go="p1-3">3. Balkir</a><a href="#" data-go="p1-4">4. Bistline 외</a><a href="#" data-go="p1-5">5. Aldy</a><a href="#" data-go="p1-6">6. Modo Energy</a><a href="#" data-go="p1-7">7. Lala</a><span class="grp">유럽·국제기구</span><a href="#" data-go="p1-8">8. Waidelich·Krug·Steffen</a><a href="#" data-go="p1-9">9. Waidelich·Steffen</a><a href="#" data-go="p1-10">10. Geddes 외</a><a href="#" data-go="p1-11">11. Egli 외</a><a href="#" data-go="p1-12">12. Felbermayr·Yalcin</a><a href="#" data-go="p1-13">13. Gabor</a><a href="#" data-go="p1-14">14. Broccolini 외</a><span class="grp">일본</span><a href="#" data-go="p1-15">15. 植杉·内田·水杉</a><a href="#" data-go="p1-16">16. 宮川 외</a><a href="#" data-go="p1-17">17. 村上義昭</a><span class="grp">한국</span><a href="#" data-go="p1-18">18. 김현욱</a><a href="#" data-go="p1-19">19. 이장욱</a><a href="#" data-go="p1-20">20. 송정석 외</a></nav><nav class="toc" data-tab="p2"><a href="#" data-go="p2-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p2-ms1" class="sub">초록</a><a href="#" data-go="p2-ms2" class="sub">1. 서론</a><a href="#" data-go="p2-ms3" class="sub">2. 배경</a><a href="#" data-go="p2-ms4" class="sub">3. 모형과 가정</a><a href="#" data-go="p2-ms5" class="sub">4. 결과</a><a href="#" data-go="p2-ms5b" class="sub updl">4.4 태양광 단가 민감도</a><a href="#" data-go="p2-ms6" class="sub">5. 실증 설계: PJM 용량가격 충격</a><a href="#" data-go="p2-ms7" class="sub">6. 논의와 결론</a><a href="#" data-go="p2-ms8" class="sub">참고문헌</a><a href="#" data-go="p2-ms9" class="sub">부록. 재현 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p2-0">논문2 한눈에</a><span class="grp">미국</span><a href="#" data-go="p2-1">1. Shehabi 외</a><a href="#" data-go="p2-2">2. Kay·Reaser·Taylor</a><a href="#" data-go="p2-3">3. Wiser(LBNL)</a><a href="#" data-go="p2-4">4. Kobus 외</a><a href="#" data-go="p2-5">5. Ricks·Jenkins</a><a href="#" data-go="p2-6">6. Modo Energy</a><a href="#" data-go="p2-7">7. LevelTen</a><span class="grp">유럽</span><a href="#" data-go="p2-8">8. Gohdes·Simshauser</a><a href="#" data-go="p2-9">9. Simshauser</a><a href="#" data-go="p2-10">10. Riepin·Brown</a><a href="#" data-go="p2-11">11. Riepin·Brown·Zavala</a><a href="#" data-go="p2-12">12. Landy 외</a><a href="#" data-go="p2-13">13. Mili·Côté</a><a href="#" data-go="p2-14">14. Qorbanian 외</a><span class="grp">일본</span><a href="#" data-go="p2-15">15. 自然エネルギー財団</a><a href="#" data-go="p2-16">16. 資源エネルギー庁</a><a href="#" data-go="p2-17">17. KPMG FAS</a><span class="grp">한국</span><a href="#" data-go="p2-18">18. 윤여창(KDI)</a><a href="#" data-go="p2-19">19. 기후솔루션</a><a href="#" data-go="p2-20">20. POSRI</a><a href="#" data-go="p2-21" class="updl">21. 수은 태양광 동향</a></nav><nav class="toc" data-tab="p3"><a href="#" data-go="p3-ms" class="msl">원고 v1 전문</a><a href="#" data-go="p3-ms1" class="sub">초록</a><a href="#" data-go="p3-ms2" class="sub">1. 서론</a><a href="#" data-go="p3-ms3" class="sub">2. 제도적 배경</a><a href="#" data-go="p3-ms4" class="sub">3. 선행연구와 가설</a><a href="#" data-go="p3-ms5" class="sub">4. 자료</a><a href="#" data-go="p3-ms6" class="sub">5. 실증 전략</a><a href="#" data-go="p3-ms7" class="sub">6. 코드 점검과 해석 계획</a><a href="#" data-go="p3-ms8" class="sub">7. 일정과 자료 요청</a><a href="#" data-go="p3-ms9" class="sub">참고문헌</a><a href="#" data-go="p3-ms10" class="sub">부록. 분석 코드</a><span class="grp">읽기 목록</span><a href="#" data-go="p3-0">논문3 한눈에</a><span class="grp">미국</span><a href="#" data-go="p3-1">1. Juhász</a><a href="#" data-go="p3-2">2. Liu·Liu·Makarin·Wen</a><a href="#" data-go="p3-3">3. Crosignani 외</a><a href="#" data-go="p3-4">4. Callaway·Sant'Anna</a><a href="#" data-go="p3-5">5. Rambachan·Roth</a><span class="grp">유럽</span><a href="#" data-go="p3-6">6. Egorov 외</a><a href="#" data-go="p3-7">7. Lukyanova·Zeynalov</a><span class="grp">일본</span><a href="#" data-go="p3-8">8. 牧岡·張</a><a href="#" data-go="p3-9">9. 白·早川·朴</a><a href="#" data-go="p3-10">10. Jeong(慶應)</a><span class="grp">한국</span><a href="#" data-go="p3-11">11. 고려대 석사논문</a><a href="#" data-go="p3-12">12. 문현린·김지영</a><a href="#" data-go="p3-13">13. 구민교</a><a href="#" data-go="p3-14">14. 한국생산관리학회지</a><a href="#" data-go="p3-15">15. KAIST 석사논문</a></nav></aside>
 <div><div class="mob" id="mob"></div><article class="pane" data-tab="notes"><h2 id="use">사용법</h2>
 <p>목표는 짧은 문장을 연결 장치로 이어 발표자처럼 길게 말하는 것이다. 강의 대본에서 장치를 익히고, 내 업무(KSP·EIPP·정산·인건비) 스크립트로 소리 내 연습한다.</p>
 <ol>
@@ -1122,6 +1126,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <h4>2. 셀 하나가 기준을 가른다</h4>
 <p>배터리 셀은 ESS 장비 비용의 약 52%를 차지한다(Modo Energy, 2026). 중국계 셀을 쓰는 사업은 다른 부품을 모두 바꾸어도 2027년 기준(60%)을 맞추기 어렵다. 그래서 규칙을 지키려는 사업은 셀부터 비중국계 공급자에게서 사야 한다. 2026년 말 기준으로 북미에서 분명히 비중국계인 ESS 셀 공장 7곳은 모두 한국 기업이 소유하거나 지분을 가지고 있다(Modo Energy, 2026).</p>
 <p>업계 조사에 따르면 미국산 배터리 시스템은 kWh당 약 215달러, 중국산은 약 115달러(미국 관세 부과 전)이고, 4시간형 사업의 총사업비 중앙값은 kWh당 약 309달러이다. 장비 가격 차이 100달러를 총사업비에 견주면 웃돈은 총사업비의 32%(309달러 기준)에서 40%(250달러 기준) 사이가 된다. 이 글은 이 범위를 ‘업계 웃돈’이라고 부른다.</p>
+<p class="upd">태양광에서도 같은 구조가 생기고 있다. 미국은 무역확장법 232조에 따라 폴리실리콘과 그 하류 제품에 최저수입가격(MIP)을 매기는 포고령을 냈고, 중국 밖에서 만든 폴리실리콘의 기준가는 kg당 15~28달러로 중국산(6.6달러)의 2~4배가 될 것으로 예상된다. 한화솔루션은 미국 카터스빌에 잉곳·웨이퍼·셀·모듈 일괄 생산 체제를 세웠고, 그 사이 진천공장이 미국산 웨이퍼를 들여와 셀로 가공해 수출하면서 한국의 대미 웨이퍼 수입이 크게 늘었다(강정화, 2026). 규칙이 비중국 공급망에 웃돈을 만들고, 그 자리에 한국 기업이 있다는 이 글의 구조가 ESS만의 일은 아니다. 다만 태양광은 OBBBA로 세액공제가 앞당겨 끝나므로, 웃돈을 만드는 쪽이 공제 요건보다 관세라는 차이가 있다. 태양광으로 사례를 넓히는 것은 다음 판의 과제로 남긴다. <span class="new">2026-12-08 추가</span></p>
 <h4>3. 대출은 사업이 지어지기 전에 정해진다</h4>
 <p>세액공제는 사업이 지어진 뒤에 들어오지만, 대출은 지어지기 전에 정해진다. 은행은 사업이 매년 벌어들이는 현금이 그해 갚을 원리금의 일정 배수를 넘을 때만 빌려준다. 이 배수가 DSCR(원리금상환비율)이고, 장기 계약 수입이 있는 ESS 사업에서는 보통 최저 1.3배 안팎을 요구한다. 웃돈은 총사업비를 늘리지만 매년 들어오는 현금은 바꾸지 않는다. 따라서 웃돈이 커질수록 은행이 빌려주는 돈은 그대로이고, 모자라는 돈은 지분이 채운다.</p>
 <p>정책금융은 이 지점에 들어온다. 수출신용기관은 OECD 공적수출신용협약 안에서 상업 은행보다 낮은 금리와 긴 만기를 줄 수 있고, 2023년 협약 개정으로 에너지저장 사업은 기후 관련 특례에 들어가 상환기간을 최대 22년까지 줄 수 있게 되었다[확인 필요]. 금리가 낮아지고 만기가 길어지면 같은 현금흐름으로 더 많이 빌릴 수 있다. 이 금리 차와 만기 차가 이 글이 계산하는 정책금융의 혜택이다.</p>
@@ -1674,6 +1679,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 </article>
 <article class="pane" data-tab="p2"><h2 id="p2-ms">원고 v1 전문 — 데이터센터 계약은 대출을 얼마나 늘리는가: 수익계약 유형별 대출 규모와 최소 계약가격 — 미국 태양광·ESS 사례 <span class="new">2026-12-06 추가</span></h2>
 <p class="src">How Much More Can a Data-Center Contract Borrow? Revenue Quality, Debt Sizing and Minimum Contract Prices for U.S. Solar-plus-Storage<br>REPF·대학원 폴더의 Claude 문서와 같은 내용이다(선행연구 브리핑·집필메모 탭은 문서에만 있다). [확인 필요] 표시는 원문 확인 전 항목이다.</p>
+<p class="upd"><strong>빨간 글씨: 2026-12-08 수정.</strong> 수은 인프라금융부 「2026년 하반기 태양광 산업 동향」(강정화, 2026.12.08)을 반영해 2.1·2.2절 배경, 4.4절 민감도, 6.4절 한국 함의, 참고문헌을 더했다. 표 1~5와 초록의 숫자는 바꾸지 않았다. Claude 문서판에는 아직 반영하지 않았다.</p>
 <div class="ms"><h3 id="p2-ms1">초록</h3>
 <p>데이터센터는 24시간 일정한 전력을 장기로 사려 하고, 신용도가 높다. 이런 구매자와 계약한 발전사업은 같은 설비라도 은행에서 더 많이 빌릴 수 있다. 이 글은 그 차이가 얼마인지 계산한다. 미국에 짓는 태양광 100MW와 ESS 400MWh 결합 사업 하나를 두고, 수입을 머천트(시장 판매), 부분 계약, 기업 PPA, 데이터센터 24/7 계약, 정부 차액계약(CfD) 다섯 가지로 바꾸어 가며 투자자의 요구수익률과 은행의 DSCR 기준을 함께 맞추는 최소 계약가격을 역산했다. 계약 유형별 금융 조건은 Gohdes and Simshauser(2022)의 PF 실무자 설문값을 썼다.</p>
 <p>머천트 사업의 최소 가격은 MWh당 128.5달러, 데이터센터 24/7 계약은 107.2달러로 21.3달러(17%) 낮다. 부채비율은 51%에서 67%로 오른다. 차이의 58%(12.4달러)는 지분 투자자가 낮은 수익률을 받아들이는 데서, 23%(4.8달러)는 은행이 DSCR 기준을 낮추는 데서, 19%(4.1달러)는 대출 스프레드가 줄어드는 데서 온다. 데이터센터 계약의 가치는 구매자가 내는 가격보다 사업이 받아들일 수 있는 가격의 하한을 낮추는 데 있다. 2024년 PJM 용량가격 급등을 이용해 이 경로를 자료로 확인할 실증 설계를 함께 제시한다.</p>
@@ -1688,6 +1694,8 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <h3 id="p2-ms3">2. 배경</h3>
 <h4>2.1 데이터센터 수요와 전력 가격</h4>
 <p>데이터센터 수요는 일부 지역에 몰려 있다. 미국 동부 13개 주를 맡는 계통운영자 PJM에서는 2024년 용량시장 경매 가격이 전년의 약 9배로 올랐다 [원문 확인 필요]. 용량시장은 발전사업자가 미래 특정 연도에 발전 능력을 내놓겠다고 약속하고 그 대가를 받는 시장이다. 가격이 오른 것은 계통이 예상하는 최대 수요가 늘었고 공급이 따라가지 못했다는 뜻이다. 반면 북미 태양광 PPA 가격 지수는 2026년 3분기 MWh당 64.23달러로 1년 전보다 6% 올랐다(LevelTen, 2026). 이 지수는 태양광 단독 사업의 가격이어서, 4시간 ESS를 붙여 밤에도 전력을 내는 이 글의 사업 가격과 직접 비교할 수 없다.</p>
+<p class="upd">전력 수요가 늘었다고 태양광 설치가 그만큼 늘지는 않는다. 2026년 세계 태양광 설치량은 약 560GW로 전년보다 줄어 사상 처음 역성장할 것으로 보인다. 중국이 2025년 381GW에서 240GW로 줄어든 탓이다. 미국(북미)은 인공지능발 전력 수요에도 50GW로 전년보다 3% 느는 데 그치고, 2030년에는 39GW까지 낮아질 것으로 전망된다(강정화, 2026; 원자료 BNEF). 수요가 있어도 설치가 늘지 않는다면, 사업이 서는지를 가르는 것은 수요 자체보다 그 수요를 은행이 빌려줄 수 있는 수입으로 바꾸는 계약이다. 이 글이 설치량이 아니라 계약과 대출 규모를 보는 이유다.</p>
+<p class="upd">같은 보고서는 데이터센터에 전력을 서둘러 대야 할 때 건설에 오래 걸리는 대형 원전보다 태양광과 ESS를 붙인 현장(On-Site) 발전이 새 해법으로 떠오른다고 본다. 이 글의 사업을 태양광·ESS 결합형으로 잡은 근거의 하나다.</p>
 <h4>2.2 계약 유형</h4>
 <p>표 1. 이 글이 비교하는 다섯 가지 수입 유형</p>
 <table>
@@ -1733,6 +1741,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 </tbody>
 </table>
 <p>24/7 계약은 구매자가 연간 사용량이 아니라 시간마다 쓰는 전력을 청정전력으로 맞추려는 계약이다. 태양광만으로는 밤 시간을 채울 수 없으므로 ESS가 붙어야 하고, 그래서 이 글의 사업은 태양광과 ESS의 결합형이다. 시간대별 매칭은 계통 배출도 더 확실하게 줄인다(Riepin and Brown, 2024; Ricks and Jenkins, 2024).</p>
+<p class="upd">결합형은 예외가 아니라 표준이 되어 가고 있다. 2026년 세계 리튬 배터리 저장장치 설치 전망은 112GW/307GWh에서 188GW/536GWh로 올라갔고, 새로 짓는 대형 태양광은 ESS 연계가 사실상 필수가 되었다(강정화, 2026). 호주 전력시장에서는 배터리가 낮 시간 태양광 발전량의 13~15%를 흡수하면서 태양광 출력제한율이 2025년 2분기 19%에서 2026년 3분기 13%로 내려갔다. 출력제한이 줄면 같은 설비로 팔 수 있는 전력량이 늘어난다. 그래서 ESS는 24/7 계약을 맞추는 장치이면서, 표 2의 공급량 가정(손실 12% 차감)을 바꾸는 변수이기도 하다. 다음 판에서는 출력제한률을 공급량의 민감도 변수로 넣는다.</p>
 <h4>2.3 수입의 질과 대출</h4>
 <p>텍사스(ERCOT)에서는 배터리 시장 수입이 약해지자 개발사들이 고정 수입을 주는 톨링 계약으로 옮겨 갔고, 2025년 9월까지 알려진 톨링 계약이 10건, 1.6GW였다(Modo Energy, 2025). 업계는 이 계약을 대출을 받기 위한 장치로 설명한다. 계약이 수입을 확실하게 만들고, 확실한 수입이 대출 규모를 키우고, 큰 대출이 지분 부담을 줄인다는 연결이 이 글의 모형이다.</p>
 <h3 id="p2-ms4">3. 모형과 가정</h3>
@@ -1931,6 +1940,46 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p>절반 이상이 지분 쪽에서 온다. 은행이 더 빌려주는 효과(DSCR과 스프레드)를 합쳐도 42%다. 이 결과는 지분 요구수익률 가정에 민감하므로, 미국 데이터센터 계약 사업의 실제 지분수익률을 확인하는 것이 중요하다.</p>
 <h4>4.3 기준금리 민감도</h4>
 <p>기준금리를 3.5%, 4.5%, 5.5%로 바꾸면 머천트 최소 가격은 124.5, 128.5, 132.4달러, 데이터센터 계약은 102.9, 107.2, 111.4달러다. 금리가 1%포인트 오르면 두 가격 모두 약 4달러 오르고, 두 가격의 차이는 21.0~21.6달러로 거의 변하지 않는다. 계약의 금융 효과는 금리 수준과 거의 무관하다.</p>
+<div class="upd"><h4 id="p2-ms5b">4.4 태양광 단가 민감도</h4>
+<p>모듈 가격은 더 내려가기 어렵다. 2026년 11월 TOPCon 모듈 가격은 W당 0.113달러로 연초보다 10% 올랐다. 중국 업체의 감산과 은 같은 원자재 가격 상승 때문이다. 미국에서는 무역확장법 232조에 따라 폴리실리콘과 그 하류 제품에 최저수입가격(MIP)을 매기는 포고령이 나왔고, 중국 밖에서 만든 폴리실리콘의 기준가는 kg당 15~28달러로 예상된다. 중국산 6.6달러의 2~4배다(강정화, 2026). 모듈 1W에 폴리실리콘이 약 2g 든다고 보면[확인 필요] 이 차이는 W당 약 0.02~0.04달러로, 직류·교류 비율 1.3을 곱하면 kWac당 약 20~60달러, 표 2 태양광 단가의 2~5%에 해당한다(필자 추산). 그래서 태양광 단가를 5%, 10%, 20% 올려 최소 가격을 다시 계산했다. ESS 단가와 나머지 가정은 그대로 두었다.</p>
+<p>표 6. 태양광 단가별 최소 가격($/MWh)</p>
+<table>
+<thead>
+<tr>
+<th>태양광 단가(kWac당)</th>
+<th>머천트</th>
+<th>데이터센터 24/7</th>
+<th>차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,200달러(기준)</td>
+<td>128.5</td>
+<td>107.2</td>
+<td>21.3</td>
+</tr>
+<tr>
+<td>1,260달러(+5%)</td>
+<td>131.1</td>
+<td>109.3</td>
+<td>21.9</td>
+</tr>
+<tr>
+<td>1,320달러(+10%)</td>
+<td>133.8</td>
+<td>111.4</td>
+<td>22.4</td>
+</tr>
+<tr>
+<td>1,440달러(+20%)</td>
+<td>139.1</td>
+<td>115.6</td>
+<td>23.5</td>
+</tr>
+</tbody>
+</table>
+<p>태양광 단가가 10% 오르면 최소 가격은 머천트에서 5.3달러, 데이터센터 계약에서 4.2달러 오른다. 두 가격의 차이는 21.3달러에서 22.4달러로 커진다. 원가가 오를수록 좋은 계약의 금융 효과가 커진다는 뜻이다. 계약이 좋으면 늘어난 사업비의 더 많은 부분을 싼 부채로 채우고, 남는 지분에도 낮은 수익률만 요구되기 때문이다. 공급망 규칙과 관세가 원가를 올리는 국면일수록 수익계약의 값어치가 커진다. 이 점에서 이 글은 원가 상승을 정책금융이 메우는 경우를 본 논문1과 이어진다. 계산은 부록의 모형을 그대로 다시 돌린 것이고, 기준값(표 4)이 같게 나오는 것을 확인했다.</p></div>
 <h3 id="p2-ms6">5. 실증 설계: PJM 용량가격 충격</h3>
 <h4>5.1 예측</h4>
 <p>모형이 맞다면 데이터센터 수요가 갑자기 커진 지역에서는 두 가지가 보여야 한다. 첫째, 장기계약을 맺을 구매자가 늘어 사업이 받아들일 수 있는 최소 가격이 내려가므로 새 사업의 계통연계 신청이 늘어난다. 둘째, 시간대별 공급이 가능한 저장 결합형 사업의 비중이 커진다.</p>
@@ -1947,10 +1996,14 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p>논문1은 정책금융이 금리와 만기를 바꿔 대출을 늘리는 경우를 보았다. 이 글은 계약이 DSCR 목표와 스프레드를 바꿔 대출을 늘리는 경우를 본다. 둘은 같은 대출 규모 식의 다른 항을 움직인다. 좋은 계약을 가진 사업은 상업 대출만으로도 충분히 빌릴 수 있으므로, 정책금융이 추가적일 가능성은 머천트나 부분 계약 사업에서 더 크다.</p>
 <h4>6.3 한계</h4>
 <p>계약 유형별 금융 조건이 호주 설문값이다. 데이터센터 계약의 조건은 설문에 없어 가정한 값이다. 비용·공급량 가정도 설명용이고, 시간대별 물량을 맞추지 못했을 때의 벌칙이나 대체 전력 구입 비용은 넣지 않았다. 실제 24/7 계약에서는 이 비용이 사업주에게 남는 위험이 될 수 있다.</p>
-<h4>6.4 결론</h4>
+<div class="upd"><h4>6.4 한국에 주는 함의</h4>
+<p>한국은 2026년 5월 제1차 재생에너지 기본계획에서 2030년 태양광 누적 87GW를 목표로 잡았다. 2026년 8월 누적 설치량이 33.1GW이므로 2027~2030년에 약 50GW를 새로 지어야 한다. 최근 10년 연평균 신규 설치량은 2.8GW였다(강정화, 2026). 같은 보고서는 한국 시장이 보조금과 현물 거래에 기대던 양적 성장에서 장기 고정가격 입찰, 기업 간 전력거래, 계통 수용성을 갖춘 분산형 입지 중심으로 옮겨 가는 과도기에 있다고 본다.</p>
+<p>표 3의 말로 옮기면, 한국의 태양광 수입이 머천트에 가까운 쪽에서 정부 CfD와 기업 PPA 쪽으로 이동하는 것이다. 이 글의 계산이 맞다면 그 이동만으로도 같은 설비의 최소 가격이 내려가고 대출이 늘어날 여지가 있다. 다만 두 가지를 구별해야 한다. 첫째, 보고서가 꼽는 가장 큰 걸림돌은 계약이 아니라 전력망이다. 계통에 연결되지 못하면 계약의 질은 의미가 없다. 둘째, 보고서는 개발사들이 값싼 중국산 모듈을 먼저 살 것이라 국내 제조기업의 수혜는 제한적일 것으로 본다. 계약이 대출을 키워 설치를 늘려도 그 혜택이 어느 나라 제조업으로 가는지는 별개의 문제다. 한국 사례를 넣으려면 국내 장기 고정가격 입찰과 기업 PPA 사업의 실제 금융 조건(스프레드, DSCR, 지분수익률)을 따로 모아야 한다 [확인 필요].</p></div>
+<h4>6.5 결론</h4>
 <p>데이터센터 계약은 같은 태양광·ESS 사업의 최소 가격을 머천트보다 MWh당 21.3달러(17%) 낮추고 부채비율을 16%포인트 높인다. 차이의 절반 이상은 지분 투자자가 낮은 수익률을 받아들이는 데서 온다. 데이터센터 계약의 금융 효과는 정부 차액계약에 가깝다. 다음 판은 미국 시장의 계약별 금융 조건으로 표 3을 바꾸고, 5절의 PJM 비교를 실제 자료로 추정한다.</p>
 <h3 id="p2-ms8">참고문헌</h3>
 <p>Gohdes, N., &amp; Simshauser, P. (2022). Renewable entry costs, project finance and the role of revenue quality in Australia's National Electricity Market. Energy Economics, 114, 106312.</p>
+<p class="upd">강정화 (2026). 「2026년 하반기 태양광 산업 동향」. 한국수출입은행 인프라금융부 반기보고서 VOL.2026-반기-2(2026.12.08). 주요 통계 원자료는 BNEF, 한국에너지공단, 무역협회. 보고서 내용은 작성 연구원의 견해이며 수출입은행의 공식 입장이 아니다.</p>
 <p>Kay, [이름 확인 필요], Reaser, [이름 확인 필요], &amp; Taylor, [이름 확인 필요] (2026). Processing power: The effect of data centers on wholesale electricity markets. NBER 학회 발표 논문.</p>
 <p>LevelTen Energy (2026). North American PPA Price Index, Q3 2026.</p>
 <p>Modo Energy (2025). The state of battery offtake and tolling agreements in ERCOT; How to price a BESS tolling agreement. 업계 리서치.</p>
@@ -2001,6 +2054,7 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <tr><td>18</td><td>한국</td><td>윤여창</td><td>재생에너지 구매제도 및 지원정책 개선 과제</td><td>KDI 정책연구시리즈 2023-04</td></tr>
 <tr><td>19</td><td>한국</td><td>기후솔루션</td><td>국내 기업 재생에너지 PPA 제도 현황과 과제</td><td>2024</td></tr>
 <tr><td>20</td><td>한국</td><td>포스코경영연구원</td><td>K-RE100 제도 도입 1년 평가</td><td>2022</td></tr>
+<tr class="upd"><td>21</td><td>한국</td><td>강정화(수은 인프라금융부)</td><td>2026년 하반기 태양광 산업 동향</td><td>수은 반기보고서, 2026.12</td></tr>
 </tbody>
 </table>
 <p class="src">학술 논문(1·2·4·5·8~14·18)과 실무 자료(6·7·15~17·19·20)를 섞었다. 실무 자료는 숫자의 출처로만 쓰고 인과 주장의 근거로 쓰지 않는다.</p>
@@ -2129,6 +2183,30 @@ td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 <p class="hc">2022년 초 한국에서는 전기요금이 PPA 가격보다 40% 넘게 싸고 가격 변동을 관리할 수단이 없어, 제3자 PPA 체결 실적이 없었다.</p>
 <p>K-RE100 1년 동안 74개사가 가입했고, 녹색프리미엄·REC·PPA 등 수단별 참여를 정리했다.</p>
 <p><strong>다시 보면</strong> 한국 PPA의 출발점 숫자다. 이후 변화(직접 PPA 시행, 요금 인상)를 18번과 함께 시계열로 놓는다.</p>
+
+<h2 id="p2-21" class="upd">21. 강정화 — 2026년 하반기 태양광 산업 동향</h2>
+<div class="upd">
+<p class="note">빨간 글씨: 2026-12-08 공부하고 추가한 내용</p>
+<p>한국 · 한국수출입은행 인프라금융부 · 반기보고서 VOL.2026-반기-2, 2026년 12월 8일(15쪽) <span class="lv">수은 내부 보고서</span></p>
+<p class="hc">세계 태양광은 2026년 처음 역성장하고 한 자릿수 성장 시대에 들어선다. 성장의 몫은 설치량이 아니라 ESS 결합과 개도국으로 옮겨 가고, 한국은 정책으로 시장이 커지지만 그 수혜가 중국산 모듈로 갈 위험이 있다.</p>
+<p>보고서는 세 부분이다. 세계 시장, 국내 시장, 시사점. 숫자는 대부분 BNEF 자료를 옮긴 것이다.</p>
+<table>
+<thead><tr><th>항목</th><th>핵심 숫자</th><th>논문에서 쓰는 곳</th></tr></thead>
+<tbody>
+<tr><td>세계 설치량</td><td>2026년 560GW(전년보다 감소, 사상 첫 역성장), 2027년 580GW, 2030년 전망 864GW → 660GW로 하향</td><td>논문2 2.1절</td></tr>
+<tr><td>지역별</td><td>중국 381GW(2025) → 240GW(2026), 미국 50GW 정체(2030년 39GW), 인도 60GW로 세계 2위, 중동은 미국-이란 전쟁으로 둔화</td><td>논문2 2.1절</td></tr>
+<tr><td>제품 가격(2026.11)</td><td>폴리실리콘 $6.6/kg(연초 대비 −20%), 웨이퍼 $0.17/장(−23%), TOPCon 셀 $0.047/W(−7.8%), 모듈 $0.113/W(+10%)</td><td>논문2 4.4절</td></tr>
+<tr><td>공급과잉</td><td>중국 폴리실리콘 가동률 34%, 재고 50만~60만 톤(사상 최고), 모듈 생산 Top10 중 9곳이 중국(한화큐셀 11.2GW)</td><td>배경 지식</td></tr>
+<tr><td>미국 공급망 규칙</td><td>232조 폴리실리콘 최저수입가격(MIP), 비중국산 기준가 $15~28/kg 예상</td><td>논문1 Ⅱ.2, 논문2 4.4절</td></tr>
+<tr><td>ESS 결합</td><td>2026년 리튬 배터리 설치 전망 112GW/307GWh → 188GW/536GWh, 신규 대형 태양광은 ESS 연계가 필수, 호주 출력제한율 19% → 13%</td><td>논문2 2.2절</td></tr>
+<tr><td>한국 시장</td><td>2026년 3.8GW, 누적 33.1GW(2026.8), 2030년 87GW 목표(2027~2030년 50GW), 장기 고정가격 입찰·기업 간 전력거래·분산형으로 전환 중</td><td>논문2 6.4절</td></tr>
+<tr><td>한국 무역</td><td>셀·모듈 수출 1.22억 달러(+205%, 앙골라·미국 93%), 수입 3.9억 달러(+37.7%, 주로 중국), 웨이퍼 수입 2.6억 달러(+101.7%, 미국산 급증)</td><td>논문1 Ⅱ.2</td></tr>
+</tbody>
+</table>
+<p><strong>ESS가 왜 필요한가(보고서의 네 가지 이유)</strong> ① 낮(11~15시)에 만들고 저녁에 쓰는 시차를 메운다. ② 계통이 받을 수 있는 한계를 넘는 전기를 버리지 않고 저장한다(출력제한 완화). ③ 비가 오면 발전량이 갑자기 줄어드는 출렁임을 막는다. ④ 발전소 옆에 저장해 나눠 보내면 송전탑과 변전소를 덜 지어도 된다. 이 가운데 ①과 ②가 24/7 계약과 공급량 가정에 바로 들어간다.</p>
+<p><strong>숫자를 쓸 때 주의</strong> 요약면의 '전년 대비 14.5% 감소'와 본문의 '연초 예상치 620GW 대비 9.7% 감소'는 기준이 다르다. 표의 지역별 합계로는 2025년 설치량을 따로 확인할 수 없으므로 원고에는 '전년보다 감소'로만 썼다. 사우디 설치량 '6.3W'는 6.3GW의 오기로 보인다. 한국 무역 통계는 요약면(11월까지)과 본문(10월까지)의 기간 표기가 다르므로 인용 때 본문 표를 따른다.</p>
+<p><strong>다시 보면</strong> 논문2에는 세 가지를 준다. 수요가 늘어도 설치가 늘지 않는다는 사실(왜 계약과 금융을 보는가), 결합형이 표준이 되는 흐름(사업 설계의 근거), 그리고 모듈 가격 바닥과 미국 MIP(원가 상승 민감도). 논문1에는 태양광에도 '규칙이 만든 웃돈 + 한국 기업의 비중국 공급자 자리'라는 같은 구조가 생긴다는 점을 준다. 앙골라 농촌 태양광+ESS 사업(포르투갈 MCA 시공, 독일 수출신용기관 등 유럽 금융, HD현대에너지솔루션 모듈 공급)은 수출신용기관 금융이 다른 나라 제조업의 수출로 이어지는 사례로, 논문1의 1번 Kabir 외·12번 Felbermayr·Yalcin과 함께 볼 수 있다. 내부 반기보고서이므로 학술 인용보다 숫자 출처와 배경 설명에 쓰고, 핵심 숫자는 BNEF 원자료로 다시 확인한다.</p>
+</div>
 </article>
 <article class="pane" data-tab="p3"><h2 id="p3-ms">원고 v1 전문 — 막혔다 풀리면 되돌아가는가: 2019년 일본 수출규제와 2023년 해제가 한국 반도체 소재 수입에 남긴 효과 <span class="new">2026-12-06 추가</span></h2>
 <p class="src">Does Sourcing Return When Controls Are Lifted? Japan&#x27;s 2019 Export Controls, the 2023 Reversal and Korea&#x27;s Semiconductor Materials Imports<br>REPF·대학원 폴더의 Claude 문서와 같은 내용이다(선행연구 브리핑·집필메모 탭은 문서에만 있다). [확인 필요] 표시는 원문 확인 전 항목이다.</p>
