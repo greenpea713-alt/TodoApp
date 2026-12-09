@@ -17,18 +17,6 @@
   --fade:linear-gradient(to bottom, var(--bg-canvas) 60%, transparent);
   --pill-inset:inset 0 0.5px 0 rgba(255,255,255,0.9);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg-canvas:#0F0F12; --bg-surface:#1A1A1E; --bg-subtle:rgba(255,255,255,0.06);
-    --bg-glass:rgba(28,28,32,0.78); --text-primary:#F4F4F5; --text-body:#D4D4D8;
-    --text-muted:#A1A1AA; --hairline:rgba(255,255,255,0.08);
-    --shadow-card:0 4px 16px rgba(0,0,0,0.4), inset 0 0.5px 0 rgba(255,255,255,0.08);
-    --accent:#2DD4BF; --accent-tint:rgba(45,212,191,0.14); --danger:#F87171;
-    --ok:#34D399; --ok-tint:rgba(52,211,153,0.14);
-    --fade:linear-gradient(to bottom, var(--bg-canvas) 60%, transparent);
-    --pill-inset:inset 0 0.5px 0 rgba(255,255,255,0.08);
-  }
-}
 :root[data-theme="dark"]{
   --bg-canvas:#0F0F12; --bg-surface:#1A1A1E; --bg-subtle:rgba(255,255,255,0.06);
   --bg-glass:rgba(28,28,32,0.78); --text-primary:#F4F4F5; --text-body:#D4D4D8;
@@ -119,8 +107,9 @@ h2{font-size:17px; font-weight:700; letter-spacing:-0.02em; line-height:1.35; co
 .choice.wrong{border-color:var(--danger); background:rgba(220,38,38,0.06)}
 .choice.wrong .k{background:var(--danger); color:#fff}
 .choice.dim{opacity:0.55}
-.callout{border-radius:var(--radius-inner); background:var(--bg-subtle); padding:12px 14px; margin-top:10px}
-.callout .lab{font-size:12px; font-weight:600; color:var(--text-muted); margin-bottom:4px}
+.callout{border-radius:var(--radius-inner); background:var(--bg-subtle); padding:14px 16px; margin-top:10px}
+.callout .lab{font-size:12px; font-weight:600; color:var(--text-muted); margin-bottom:6px}
+.callout .prose{white-space:pre-line}
 .topicrow{display:flex; align-items:center; gap:10px; padding:11px 2px; border-bottom:0.5px solid var(--hairline); cursor:pointer}
 .topicrow:last-child{border-bottom:0}
 .topicrow .grow{flex:1; min-width:0}
@@ -161,7 +150,7 @@ const QUESTIONS = [{"id":"FAR-001","subject":"FAR","topic":"Statement of cash fl
 const STORE = 'uworld-cpa-mock-v1';
 const state = {
   view:'home', subject:null, topic:null, mode:'practice',
-  order:[], idx:0, revealed:false, pick:null, theme:'auto', filter:'all'
+  order:[], idx:0, revealed:false, pick:null, theme:'light', filter:'all'
 };
 let db = load();
 
@@ -200,12 +189,13 @@ const SUBJ_CODES = SUBJECTS.map(s=>s.c);
 const sumLine = () => SUBJECTS.map(s=>s.c+' '+bySubject(s.c).length).join(' · ');
 
 function setTheme(t){
-  state.theme = t;
-  if(t==='auto'){ document.documentElement.removeAttribute('data-theme'); }
-  else { document.documentElement.setAttribute('data-theme', t); }
-  try{ localStorage.setItem(STORE+'-theme', t); }catch(e){}
+  const next = (t==='dark') ? 'dark' : 'light';
+  state.theme = next;
+  if(next==='dark'){ document.documentElement.setAttribute('data-theme', 'dark'); }
+  else { document.documentElement.removeAttribute('data-theme'); }
+  try{ localStorage.setItem(STORE+'-theme', next); }catch(e){}
 }
-try{ const t = localStorage.getItem(STORE+'-theme'); if(t) setTheme(t); }catch(e){}
+try{ const t = localStorage.getItem(STORE+'-theme'); if(t==='dark') setTheme('dark'); else setTheme('light'); }catch(e){}
 
 /* ---------- header + bottom nav ---------- */
 function header(){
@@ -241,8 +231,7 @@ function navTo(k){
   render();
 }
 function cycleTheme(){
-  const order = ['auto','light','dark'];
-  setTheme(order[(order.indexOf(state.theme)+1)%3]);
+  setTheme(state.theme==='dark'?'light':'dark');
   render();
 }
 function goBack(){
@@ -293,7 +282,7 @@ function viewHome(){
       </div>
     </div>
     ${cards}
-    <div class="theme-note">답안·플래그는 이 기기에만 저장됩니다 · 테마 ${state.theme==='auto'?'자동':state.theme==='light'?'라이트':'다크'}</div>
+    <div class="theme-note">답안·플래그는 이 기기에만 저장됩니다 · 테마 ${state.theme==='dark'?'다크':'라이트'}</div>
   </div>`;
 }
 function openSubject(s){ state.subject=s; state.view='subject'; render(); }
