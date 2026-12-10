@@ -596,38 +596,51 @@ function cpaSvg(c, mode){
       shape = `<path d="M50 11 C56 11 60 15 60 21 C73 23 85 35 85 52 C85 72 70 88 50 88 C30 88 15 72 15 52 C15 35 27 23 40 21 C40 15 44 11 50 11 Z" fill="url(#${gid})"/>`;
       ey = 54; break;
   }
-  const body = `<g filter="url(#${sid})">${shape}</g>
+  const g3d = 'g3_'+c.k+(study?'_s':'');
+  const gloss = 'gl_'+c.k+(study?'_s':'');
+  const body = `<g filter="url(#${sid})">
+      ${shape}
+      <g style="mix-blend-mode:overlay; opacity:0.85">${shape.replaceAll('url(#'+gid+')', 'url(#'+gloss+')')}</g>
+      <g opacity="0.5">${shape.replaceAll('url(#'+gid+')', 'none" stroke="rgba(255,255,255,0.6)" stroke-width="1.4')}</g>
+    </g>
     <g class="pk-eyes">
-      <ellipse cx="${ex}" cy="${ey}" rx="6.2" ry="10.5" fill="#18181B"/>
-      <ellipse cx="${ex2}" cy="${ey}" rx="6.2" ry="10.5" fill="#18181B"/>
+      <ellipse cx="${ex}" cy="${ey}" rx="6.6" ry="10.8" fill="#111115"/>
+      <circle cx="${ex-1.8}" cy="${ey-3.8}" r="2.6" fill="#FFFFFF"/>
+      <circle cx="${ex+1.7}" cy="${ey+3.8}" r="1.15" fill="rgba(255,255,255,0.82)"/>
+      <ellipse cx="${ex2}" cy="${ey}" rx="6.6" ry="10.8" fill="#111115"/>
+      <circle cx="${ex2-1.8}" cy="${ey-3.8}" r="2.6" fill="#FFFFFF"/>
+      <circle cx="${ex2+1.7}" cy="${ey+3.8}" r="1.15" fill="rgba(255,255,255,0.82)"/>
     </g>`;
+  const defs = `<defs>
+      <radialGradient id="${gid}" cx="35%" cy="28%" r="72%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+        <stop offset="0%" stop-color="${c.c1}"/>
+        <stop offset="58%" stop-color="${c.c1}"/>
+        <stop offset="100%" stop-color="${c.c2}"/>
+      </radialGradient>
+      <linearGradient id="${gloss}" x1="0.25" y1="0" x2="0.75" y2="1">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+        <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+        <stop offset="72%" stop-color="#000000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
+      </linearGradient>
+      <filter id="${sid}" x="-14%" y="-14%" width="128%" height="128%">
+        <feDropShadow dx="0" dy="3" stdDeviation="2.4" flood-color="#000" flood-opacity="0.16"/>
+      </filter>
+    </defs>`;
   if(!study){
     return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="${gid}" x1="0.2" y1="0" x2="0.8" y2="1">
-          <stop offset="0%" stop-color="${c.c1}"/><stop offset="100%" stop-color="${c.c2}"/>
-        </linearGradient>
-        <filter id="${sid}" x="-12%" y="-12%" width="124%" height="124%">
-          <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#000" flood-opacity="0.12"/>
-        </filter>
-      </defs>
+      ${defs}
       ${body}
     </svg>`;
   }
   return `<svg viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="${gid}" x1="0.2" y1="0" x2="0.8" y2="1">
-        <stop offset="0%" stop-color="${c.c1}"/><stop offset="100%" stop-color="${c.c2}"/>
-      </linearGradient>
-      <filter id="${sid}" x="-12%" y="-12%" width="124%" height="124%">
-        <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#000" flood-opacity="0.12"/>
-      </filter>
-    </defs>
+    ${defs}
     <g class="pk-study" transform="translate(0,-4) scale(0.92)" style="transform-origin:50px 50px">
       ${body}
     </g>
-    <circle class="pk-hl" cx="27" cy="79" r="5.5" fill="url(#${gid})"/>
-    <circle class="pk-hr" cx="73" cy="79" r="5.5" fill="url(#${gid})"/>
+    <circle class="pk-hl" cx="27" cy="79" r="5.5" fill="${c.c1}" stroke="${c.c2}" stroke-width="0.8"/>
+    <circle class="pk-hr" cx="73" cy="79" r="5.5" fill="${c.c1}" stroke="${c.c2}" stroke-width="0.8"/>
     <rect x="20" y="70" width="60" height="34" rx="4.5" fill="#E4E4E7" stroke="#A1A1AA" stroke-width="1.4"/>
     <circle cx="50" cy="87" r="4.2" fill="#FFFFFF" opacity="0.9"/>
     <path d="M12 104 L88 104 C90 104 91 107 89 109 L11 109 C9 107 10 104 12 104 Z" fill="#D4D4D8" stroke="#A1A1AA" stroke-width="1"/>
