@@ -484,7 +484,7 @@ function examInfo(){
   return { raw, days, left, done, perDay: days ? Math.ceil(left/days) : left };
 }
 
-/* ---------- 18종 CPA 피클 친구들 (기본 14종 + 레벨업 스페셜 4종) ---------- */
+/* ---------- 18종 CPA 말랑 피클 친구들 (기본 14종 + 레벨업 스페셜 4종) ---------- */
 const PICKLES = [
   {k:'o3d', n:'애기 토순 피클', s:'토순 피클', e:'기본 대표', lock:0, shape:'long', body:'#A8DE8F', shade:'#74BF64', acc:['ears','bow'], bowC:'#FF8FAB', hold:'book', face:'smile'},
   {k:'mint_t', n:'반짝 계산기 피클', s:'계산기 피클', e:'Lv.2 해금', lock:2, shape:'long', body:'#A9EBD2', shade:'#6FCFAB', acc:['visor'], hold:'calc', face:'open', sparkle:1},
@@ -513,11 +513,30 @@ function avatarOf(){
   if(!found || (found.lock && curLv < found.lock)) return AVATARS[0];
   return found;
 }
-/* 산리오풍(둥근 실루엣·굵은 갈색 외곽선·작은 점눈·볼터치) 오리지널 피클 SVG */
+/* 말랑 3D 젤리 질감의 오리지널 피클 SVG (그라데이션 몸통 · 광택 · 바닥 그림자) */
+let PK_UID = 0;
+function pkMix(hex, to, t){
+  const n = parseInt(hex.slice(1),16), r=n>>16, g=(n>>8)&255, b=n&255;
+  const T = to==='w'?255:0, f = v=>Math.round(v+(T-v)*t);
+  return '#'+((1<<24)+(f(r)<<16)+(f(g)<<8)+f(b)).toString(16).slice(1);
+}
 function pickleSvg(c){
-  const OL = '#4B3A33', SW = 2.4;
-  const ln = `stroke="${OL}" stroke-width="${SW}" stroke-linejoin="round" stroke-linecap="round"`;
-  const thin = `stroke="${OL}" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"`;
+  const uid = 'pk'+(++PK_UID);
+  const OL = '#3A2E2A';
+  let defs = '', gi = 0;
+  /* 입체 채움: 왼쪽 위가 밝고 오른쪽 아래로 짙어지는 구형 그라데이션 */
+  const ball = (col, dark) => {
+    const id = uid+'b'+(gi++);
+    dark = dark || pkMix(col,'k',.22);
+    defs += `<radialGradient id="${id}" cx="35%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="${pkMix(col,'w',.6)}"/><stop offset="45%" stop-color="${col}"/>
+      <stop offset="100%" stop-color="${dark}"/></radialGradient>`;
+    return `url(#${id})`;
+  };
+  const edge = col => `stroke="${pkMix(col,'k',.3)}" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"`;
+  const ln = edge(c.shade), thin = `stroke="${OL}" stroke-opacity=".28" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"`;
+  const line = `stroke="${OL}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"`;
+  const BODY = ball(c.body, c.shade), LIMB = ball(c.body, c.shade), FOOT = ball(c.shade);
   const G = {
     long:  {T:24, F:52, L:29, R:71, B:94},
     round: {T:30, F:58, L:19, R:81, B:90},
@@ -528,149 +547,163 @@ function pickleSvg(c){
   const has = a => acc.includes(a);
   let back = '', body = '', deco = '', face = '', front = '', top = '', fx = '';
 
-  /* 뒤: 토끼 귀 · 발 */
+  /* 바닥 그림자 */
+  const sh = uid+'s';
+  defs += `<radialGradient id="${sh}"><stop offset="0%" stop-color="#000" stop-opacity=".22"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient>`;
+  back += `<ellipse cx="50" cy="${B+4}" rx="${c.shape==='round'?30:24}" ry="5" fill="url(#${sh})"/>`;
+  /* 토끼 귀 */
   if(has('ears')){
-    back += `<ellipse cx="40" cy="${T-7}" rx="6.5" ry="13" transform="rotate(-10 40 ${T-7})" fill="${c.body}" ${ln}/>
-             <ellipse cx="40" cy="${T-6}" rx="3" ry="8.5" transform="rotate(-10 40 ${T-6})" fill="#FFB3C6"/>
-             <ellipse cx="60" cy="${T-7}" rx="6.5" ry="13" transform="rotate(10 60 ${T-7})" fill="${c.body}" ${ln}/>
-             <ellipse cx="60" cy="${T-6}" rx="3" ry="8.5" transform="rotate(10 60 ${T-6})" fill="#FFB3C6"/>`;
+    const E = ball(c.body, c.shade);
+    back += `<ellipse cx="40" cy="${T-7}" rx="6.5" ry="13" transform="rotate(-10 40 ${T-7})" fill="${E}" ${ln}/>
+             <ellipse cx="40" cy="${T-6}" rx="3" ry="8.5" transform="rotate(-10 40 ${T-6})" fill="#FFB8C9" opacity=".85"/>
+             <ellipse cx="60" cy="${T-7}" rx="6.5" ry="13" transform="rotate(10 60 ${T-7})" fill="${E}" ${ln}/>
+             <ellipse cx="60" cy="${T-6}" rx="3" ry="8.5" transform="rotate(10 60 ${T-6})" fill="#FFB8C9" opacity=".85"/>`;
   }
-  back += `<ellipse cx="42" cy="${B}" rx="6.5" ry="4" fill="${c.shade}" ${ln}/>
-           <ellipse cx="58" cy="${B}" rx="6.5" ry="4" fill="${c.shade}" ${ln}/>`;
+  back += `<ellipse cx="42" cy="${B}" rx="6.5" ry="4.2" fill="${FOOT}" ${ln}/>
+           <ellipse cx="58" cy="${B}" rx="6.5" ry="4.2" fill="${FOOT}" ${ln}/>`;
 
   /* 몸통 */
-  if(c.shape==='round'){
-    body = `<ellipse cx="50" cy="60" rx="31" ry="30" fill="${c.body}" ${ln}/>`;
-  }else{
-    body = `<rect x="${L}" y="${T}" width="${R-L}" height="${B-T-1}" rx="${(R-L)/2}" fill="${c.body}" ${ln}/>`;
-  }
-  /* 하이라이트 · 오돌토돌 · 양파 링 */
-  deco += `<ellipse cx="${L+8}" cy="${T+16}" rx="3.2" ry="8" transform="rotate(12 ${L+8} ${T+16})" fill="#fff" opacity=".6"/>`;
+  if(c.shape==='round') body = `<ellipse cx="50" cy="60" rx="31" ry="30" fill="${BODY}" ${ln}/>`;
+  else body = `<rect x="${L}" y="${T}" width="${R-L}" height="${B-T-1}" rx="${(R-L)/2}" fill="${BODY}" ${ln}/>`;
+
+  /* 오돌토돌 (살짝 솟은 돌기) · 양파 링 */
   if(c.shape!=='round'){
-    [[L+9,B-22],[R-8,T+22],[R-10,B-14],[L+12,B-8]].forEach(([x,y])=>{ deco += `<circle cx="${x}" cy="${y}" r="1.9" fill="${c.shade}"/>`; });
+    [[L+9,B-22],[R-8,T+22],[R-10,B-14],[L+12,B-8]].forEach(([x,y])=>{
+      deco += `<circle cx="${x}" cy="${y}" r="2.1" fill="${pkMix(c.shade,'k',.05)}" opacity=".75"/><circle cx="${x-0.6}" cy="${y-0.7}" r=".8" fill="#fff" opacity=".7"/>`;
+    });
   }
   if(has('rings')){
-    deco += `<path d="M31 46 Q50 38 69 46" fill="none" stroke="${c.shade}" stroke-width="2"/>
-             <path d="M27 78 Q50 86 73 78" fill="none" stroke="${c.shade}" stroke-width="2"/>`;
+    deco += `<path d="M31 46 Q50 38 69 46" fill="none" stroke="${c.shade}" stroke-width="2" opacity=".8"/>
+             <path d="M27 78 Q50 86 73 78" fill="none" stroke="${c.shade}" stroke-width="2" opacity=".8"/>`;
   }
+  /* 광택: 부드러운 큰 하이라이트 + 반짝 점 */
+  const gl = uid+'g';
+  defs += `<radialGradient id="${gl}"><stop offset="0%" stop-color="#fff" stop-opacity=".95"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient>`;
+  deco += `<ellipse cx="${L+(c.shape==='round'?14:10)}" cy="${T+(c.shape==='round'?14:15)}" rx="${c.shape==='round'?10:7}" ry="${c.shape==='round'?7:11}" transform="rotate(${c.shape==='round'?-30:12} ${L+10} ${T+15})" fill="url(#${gl})" opacity=".85"/>
+           <circle cx="${L+(c.shape==='round'?11:8)}" cy="${T+(c.shape==='round'?12:10)}" r="1.8" fill="#fff"/>`;
 
   /* 얼굴 */
-  const eye = x => `<ellipse cx="${x}" cy="${F}" rx="2.7" ry="3.5" fill="${OL}"/><circle cx="${x+0.9}" cy="${F-1.3}" r="0.95" fill="#fff"/>`;
-  const shut = x => `<path d="M${x-3.2} ${F} q3.2 -3.4 6.4 0" fill="none" ${thin}/>`;
-  const sleep = x => `<path d="M${x-3.2} ${F-0.5} q3.2 3 6.4 0" fill="none" ${thin}/>`;
+  const eye = x => `<ellipse cx="${x}" cy="${F}" rx="2.8" ry="3.4" fill="${OL}"/><circle cx="${x+0.9}" cy="${F-1.3}" r="1.05" fill="#fff"/><circle cx="${x-0.9}" cy="${F+1.4}" r=".45" fill="#fff" opacity=".8"/>`;
+  const shut = x => `<path d="M${x-3.2} ${F} q3.2 -3.4 6.4 0" fill="none" ${line}/>`;
+  const sleep = x => `<path d="M${x-3.2} ${F-0.5} q3.2 3 6.4 0" fill="none" ${line}/>`;
   if(c.face==='sleepy') face += sleep(41)+sleep(59);
   else if(c.face==='wink') face += shut(41)+eye(59);
   else face += eye(41)+eye(59);
-  face += `<ellipse cx="34.5" cy="${F+6}" rx="4.4" ry="2.5" fill="#FF8FAB" opacity=".7"/>
-           <ellipse cx="65.5" cy="${F+6}" rx="4.4" ry="2.5" fill="#FF8FAB" opacity=".7"/>`;
+  const bl = uid+'k';
+  defs += `<radialGradient id="${bl}"><stop offset="0%" stop-color="#FF7FA0" stop-opacity=".75"/><stop offset="100%" stop-color="#FF7FA0" stop-opacity="0"/></radialGradient>`;
+  face += `<ellipse cx="34" cy="${F+6}" rx="6" ry="3.6" fill="url(#${bl})"/><ellipse cx="66" cy="${F+6}" rx="6" ry="3.6" fill="url(#${bl})"/>`;
   const M = F+4.5;
-  if(c.face==='open') face += `<path d="M46.2 ${M} q3.8 6 7.6 0 z" fill="#F0607E" ${thin}/>`;
-  else if(c.face==='cat') face += `<path d="M45 ${M} q2.5 3 5 0 q2.5 3 5 0" fill="none" ${thin}/>`;
+  if(c.face==='open') face += `<path d="M46.2 ${M} q3.8 6 7.6 0 z" fill="#E8577A" stroke="${OL}" stroke-width="1.4" stroke-linejoin="round"/><ellipse cx="50" cy="${M+3}" rx="1.8" ry="1" fill="#FF9DB3"/>`;
+  else if(c.face==='cat') face += `<path d="M45 ${M} q2.5 3 5 0 q2.5 3 5 0" fill="none" ${line}/>`;
   else if(c.face==='sleepy') face += `<ellipse cx="50" cy="${M+1}" rx="1.6" ry="1.9" fill="${OL}"/>`;
-  else face += `<path d="M46.8 ${M} q3.2 3.2 6.4 0" fill="none" ${thin}/>`;
+  else face += `<path d="M46.8 ${M} q3.2 3.2 6.4 0" fill="none" ${line}/>`;
   if(has('glasses')){
-    face += `<circle cx="41" cy="${F}" r="6.4" fill="#fff" fill-opacity=".25" ${thin}/>
-             <circle cx="59" cy="${F}" r="6.4" fill="#fff" fill-opacity=".25" ${thin}/>
-             <path d="M47.4 ${F} q2.6 -2 5.2 0" fill="none" ${thin}/>`;
+    face += `<circle cx="41" cy="${F}" r="6.4" fill="#fff" fill-opacity=".22" stroke="#8A5A2B" stroke-width="1.5"/>
+             <circle cx="59" cy="${F}" r="6.4" fill="#fff" fill-opacity=".22" stroke="#8A5A2B" stroke-width="1.5"/>
+             <path d="M47.4 ${F} q2.6 -2 5.2 0" fill="none" stroke="#8A5A2B" stroke-width="1.5"/>
+             <path d="M37 ${F-3} l2.5 -1.5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity=".9"/>`;
   }
 
   /* 몸 앞: 넥타이 · 나비넥타이 */
   const N = F+13;
-  if(has('tie')) front += `<path d="M47 ${N} h6 l-1 3 l3 10 l-5 4 l-5 -4 l3 -10 z" fill="${c.tieC}" ${thin}/>`;
-  if(has('bowtie')) front += `<path d="M50 ${N+1} l-8 -4 v8 z M50 ${N+1} l8 -4 v8 z" fill="${c.tieC}" ${thin}/><circle cx="50" cy="${N+1}" r="2.2" fill="${c.tieC}" ${thin}/>`;
+  if(has('tie')) front += `<path d="M47 ${N} h6 l-1 3 l3 10 l-5 4 l-5 -4 l3 -10 z" fill="${ball(c.tieC)}" ${thin}/>`;
+  if(has('bowtie')){ const tb = ball(c.tieC); front += `<path d="M50 ${N+1} l-8 -4 v8 z M50 ${N+1} l8 -4 v8 z" fill="${tb}" ${thin}/><circle cx="50" cy="${N+1}" r="2.2" fill="${tb}" ${thin}/>`; }
 
   /* 손에 든 것 */
   const H = F+15;
   if(c.hold==='book'){
-    front += `<rect x="38" y="${H}" width="24" height="16" rx="2.5" fill="#3E8E68" ${thin}/>
+    front += `<rect x="38" y="${H}" width="24" height="16" rx="2.5" fill="${ball('#3E9A6E')}" ${thin}/>
               <path d="M41 ${H+2.5} v11" stroke="#2C6B4D" stroke-width="1.4"/>
               <text x="51.5" y="${H+10.6}" text-anchor="middle" font-size="6.4" font-weight="900" fill="#FFE58A" font-family="sans-serif">CPA</text>`;
   }else if(c.hold==='coffee'){
-    front += `<path d="M58 ${H+4} q6 0 6 4.5 t-6 4.5" fill="none" ${thin}/>
-              <path d="M40 ${H+1} h19 l-2 15 q-7.5 3 -15 0 z" fill="#fff" ${thin}/>
+    front += `<path d="M58 ${H+4} q6 0 6 4.5 t-6 4.5" fill="none" stroke="#D9DEE4" stroke-width="2.2"/>
+              <path d="M40 ${H+1} h19 l-2 15 q-7.5 3 -15 0 z" fill="${ball('#FFFFFF','#D9DEE4')}" ${thin}/>
               <rect x="40.5" y="${H+5}" width="18" height="4" fill="#C98F5E"/>`;
   }else if(c.hold==='calc'){
-    front += `<rect x="41" y="${H-1}" width="18" height="21" rx="3" fill="#fff" ${thin}/>
+    front += `<rect x="41" y="${H-1}" width="18" height="21" rx="3" fill="${ball('#FFFFFF','#D5DBE2')}" ${thin}/>
               <rect x="43.5" y="${H+1.5}" width="13" height="5" rx="1.2" fill="#BDE7D5"/>
               ${[0,1,2].map(r=>[0,1,2].map(cc=>`<circle cx="${45.5+cc*4.5}" cy="${H+10+r*3.6}" r="1.2" fill="${cc===2&&r===2?'#FF8FAB':'#9AA3AE'}"/>`).join('')).join('')}`;
   }else if(c.hold==='laptop'){
-    front += `<rect x="36" y="${H-2}" width="28" height="15" rx="2" fill="#E9EDF2" ${thin}/>
+    front += `<rect x="36" y="${H-2}" width="28" height="15" rx="2" fill="${ball('#F1F4F8','#C9D0DA')}" ${thin}/>
               <path d="M50 ${H+3.4} c-1.6 -1.6 -4 0.3 0 3.4 c4 -3.1 1.6 -5 0 -3.4 z" fill="#FF8FAB"/>
-              <path d="M32 ${H+13} h36 l-3 4 h-30 z" fill="#CBD2DB" ${thin}/>`;
+              <path d="M32 ${H+13} h36 l-3 4 h-30 z" fill="${ball('#D5DBE3','#A9B2BF')}" ${thin}/>`;
   }
-  /* 팔 (손에 든 것 위로) */
+  /* 팔 */
   const ay = c.hold ? H+5 : F+16;
   const ax = c.hold ? 9 : 0;
-  front += `<ellipse cx="${(c.shape==='round'?L+4:L)+ax}" cy="${ay}" rx="5" ry="4.2" fill="${c.body}" ${ln}/>
-            <ellipse cx="${(c.shape==='round'?R-4:R)-ax}" cy="${ay}" rx="5" ry="4.2" fill="${c.body}" ${ln}/>`;
+  front += `<ellipse cx="${(c.shape==='round'?L+4:L)+ax}" cy="${ay}" rx="5" ry="4.2" fill="${LIMB}" ${ln}/>
+            <ellipse cx="${(c.shape==='round'?R-4:R)-ax}" cy="${ay}" rx="5" ry="4.2" fill="${LIMB}" ${ln}/>`;
 
   /* 머리 위 소품 */
   if(has('bow')){
-    const x = has('ears') ? 50 : 63, y = has('ears') ? T+2 : T+4;
-    top += `<path d="M${x} ${y} C${x-11} ${y-12} ${x-16} ${y+9} ${x} ${y} Z M${x} ${y} C${x+11} ${y-12} ${x+16} ${y+9} ${x} ${y} Z" fill="${c.bowC}" ${thin}/>
-            <circle cx="${x}" cy="${y}" r="2.6" fill="${c.bowC}" ${thin}/>`;
+    const x = has('ears') ? 50 : 63, y = has('ears') ? T+2 : T+4, bf = ball(c.bowC);
+    top += `<path d="M${x} ${y} C${x-11} ${y-12} ${x-16} ${y+9} ${x} ${y} Z M${x} ${y} C${x+11} ${y-12} ${x+16} ${y+9} ${x} ${y} Z" fill="${bf}" ${thin}/>
+            <circle cx="${x}" cy="${y}" r="2.6" fill="${bf}" ${thin}/>`;
   }
   if(has('sprout')){
-    top += `<path d="M50 ${T+1} v-7" ${thin} fill="none"/>
-            <ellipse cx="44" cy="${T-8}" rx="6.5" ry="3.4" transform="rotate(-25 44 ${T-8})" fill="#7DCB72" ${thin}/>
-            <ellipse cx="56" cy="${T-9}" rx="6.5" ry="3.4" transform="rotate(25 56 ${T-9})" fill="#7DCB72" ${thin}/>`;
+    const lf = ball('#7DCB72');
+    top += `<path d="M50 ${T+1} v-7" stroke="#4E9A4F" stroke-width="1.8" stroke-linecap="round"/>
+            <ellipse cx="44" cy="${T-8}" rx="6.5" ry="3.4" transform="rotate(-25 44 ${T-8})" fill="${lf}" ${thin}/>
+            <ellipse cx="56" cy="${T-9}" rx="6.5" ry="3.4" transform="rotate(25 56 ${T-9})" fill="${lf}" ${thin}/>`;
   }
   if(has('stem')){
-    top += `<path d="M38 ${T+5} q12 -9 24 0 q-6 4 -12 2 q-6 2 -12 -2 z" fill="#4E9A4F" ${thin}/>
-            <path d="M50 ${T+1} q1 -7 5 -9" fill="none" stroke="${OL}" stroke-width="2.6" stroke-linecap="round"/>`;
+    top += `<path d="M38 ${T+5} q12 -9 24 0 q-6 4 -12 2 q-6 2 -12 -2 z" fill="${ball('#5BAA5C')}" ${thin}/>
+            <path d="M50 ${T+1} q1 -7 5 -9" fill="none" stroke="#4E8A3F" stroke-width="2.8" stroke-linecap="round"/>`;
   }
   if(has('star')){
-    top += `<path d="M36 ${T+6} l1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 z" fill="#FFD84D" ${thin}/>`;
+    top += `<path d="M36 ${T+6} l1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 z" fill="${ball('#FFD84D','#F0A500')}" ${thin}/>`;
   }
   if(has('beret')){
-    top += `<ellipse cx="47" cy="${T+1}" rx="20" ry="7" transform="rotate(-8 47 ${T+1})" fill="${c.hatC}" ${ln}/>
-            <path d="M44 ${T-6} q1 -4 4 -4" fill="none" stroke="${OL}" stroke-width="2.4" stroke-linecap="round"/>`;
+    top += `<ellipse cx="47" cy="${T+1}" rx="20" ry="7" transform="rotate(-8 47 ${T+1})" fill="${ball(c.hatC)}" ${thin}/>
+            <path d="M44 ${T-6} q1 -4 4 -4" fill="none" stroke="${pkMix(c.hatC,'k',.25)}" stroke-width="2.4" stroke-linecap="round"/>`;
   }
   if(has('gradcap')){
-    top += `<path d="M36 ${T+4} q14 -5 28 0 v6 q-14 -4 -28 0 z" fill="#3A3F58" ${thin}/>
-            <path d="M50 ${T-9} l22 7 -22 7 -22 -7 z" fill="#4A5070" ${thin}/>
+    top += `<path d="M36 ${T+4} q14 -5 28 0 v6 q-14 -4 -28 0 z" fill="${ball('#3A3F58')}" ${thin}/>
+            <path d="M50 ${T-9} l22 7 -22 7 -22 -7 z" fill="${ball('#5A6185','#353A55')}" ${thin}/>
             <path d="M50 ${T-2} l14 3 v10" fill="none" stroke="#FFD84D" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="64" cy="${T+12}" r="2" fill="#FFD84D"/>`;
+            <circle cx="64" cy="${T+12}" r="2.2" fill="${ball('#FFD84D','#E0A800')}"/>`;
   }
   if(has('flower')){
-    const fx0=38, fy0=T+5;
-    top += [0,72,144,216,288].map(a=>`<circle cx="${(fx0+4.2*Math.cos(a*Math.PI/180)).toFixed(1)}" cy="${(fy0+4.2*Math.sin(a*Math.PI/180)).toFixed(1)}" r="3.4" fill="#fff" ${thin}/>`).join('')
-         + `<circle cx="${fx0}" cy="${fy0}" r="2.6" fill="#FFD84D" ${thin}/>`;
+    const fx0=38, fy0=T+5, pf = ball('#FFFFFF','#E6DCE8');
+    top += [0,72,144,216,288].map(a=>`<circle cx="${(fx0+4.2*Math.cos(a*Math.PI/180)).toFixed(1)}" cy="${(fy0+4.2*Math.sin(a*Math.PI/180)).toFixed(1)}" r="3.4" fill="${pf}" ${thin}/>`).join('')
+         + `<circle cx="${fx0}" cy="${fy0}" r="2.6" fill="${ball('#FFD84D','#F0A500')}"/>`;
   }
   if(has('headband')){
-    top += `<path d="M24 46 Q50 22 76 46" fill="none" stroke="${OL}" stroke-width="7" stroke-linecap="round"/>
+    top += `<path d="M24 46 Q50 22 76 46" fill="none" stroke="${pkMix(c.hatC,'k',.2)}" stroke-width="5.5" stroke-linecap="round"/>
             <path d="M24 46 Q50 22 76 46" fill="none" stroke="${c.hatC}" stroke-width="4" stroke-linecap="round"/>
-            <path d="M50 ${T+2} c-2.6 -2.6 -6.5 .5 0 5.6 c6.5 -5.1 2.6 -8.2 0 -5.6 z" fill="#fff" ${thin}/>`;
+            <path d="M28 42 Q40 32 50 31" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+            <path d="M50 ${T+2} c-2.6 -2.6 -6.5 .5 0 5.6 c6.5 -5.1 2.6 -8.2 0 -5.6 z" fill="${ball('#FFFFFF','#E6DCE8')}" ${thin}/>`;
   }
   if(has('nightcap')){
-    top += `<path d="M32 ${T+8} Q50 ${T-22} 76 ${T-4} Q70 ${T+2} 68 ${T+8} Q50 ${T+2} 32 ${T+8} Z" fill="${c.hatC}" ${ln}/>
+    top += `<path d="M32 ${T+8} Q50 ${T-22} 76 ${T-4} Q70 ${T+2} 68 ${T+8} Q50 ${T+2} 32 ${T+8} Z" fill="${ball(c.hatC)}" ${thin}/>
             <path d="M31 ${T+8} Q50 ${T+1} 69 ${T+8}" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-            <circle cx="77" cy="${T-3}" r="4.4" fill="#fff" ${thin}/>`;
+            <circle cx="77" cy="${T-3}" r="4.4" fill="${ball('#FFFFFF','#DADCF2')}" ${thin}/>`;
   }
   if(has('visor')){
-    top += `<path d="M30 ${T+12} q20 -16 40 0" fill="none" stroke="${OL}" stroke-width="6.5" stroke-linecap="round"/>
-            <path d="M30 ${T+12} q20 -16 40 0" fill="none" stroke="#FF8FAB" stroke-width="3.6" stroke-linecap="round"/>
-            <path d="M40 ${T+6} q12 -4 24 2 q4 4 -2 5 q-10 -3 -22 -2 z" fill="#FF8FAB" ${thin}/>`;
+    top += `<path d="M30 ${T+12} q20 -16 40 0" fill="none" stroke="#E0708F" stroke-width="5" stroke-linecap="round"/>
+            <path d="M30 ${T+12} q20 -16 40 0" fill="none" stroke="#FF8FAB" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M40 ${T+6} q12 -4 24 2 q4 4 -2 5 q-10 -3 -22 -2 z" fill="${ball('#FF8FAB')}" ${thin}/>`;
   }
   if(has('phones')){
-    top += `<path d="M22 ${F-2} Q22 ${T-6} 50 ${T-6} Q78 ${T-6} 78 ${F-2}" fill="none" stroke="${OL}" stroke-width="5.5" stroke-linecap="round"/>
-            <path d="M22 ${F-2} Q22 ${T-6} 50 ${T-6} Q78 ${T-6} 78 ${F-2}" fill="none" stroke="#9AD7F5" stroke-width="2.6" stroke-linecap="round"/>
-            <rect x="15" y="${F-8}" width="9" height="14" rx="4.5" fill="#9AD7F5" ${thin}/>
-            <rect x="76" y="${F-8}" width="9" height="14" rx="4.5" fill="#9AD7F5" ${thin}/>`;
+    const pc = ball('#9AD7F5');
+    top += `<path d="M22 ${F-2} Q22 ${T-6} 50 ${T-6} Q78 ${T-6} 78 ${F-2}" fill="none" stroke="#6FB6DA" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M22 ${F-2} Q22 ${T-6} 50 ${T-6} Q78 ${T-6} 78 ${F-2}" fill="none" stroke="#B7E4F9" stroke-width="2" stroke-linecap="round"/>
+            <rect x="15" y="${F-8}" width="9" height="14" rx="4.5" fill="${pc}" ${thin}/>
+            <rect x="76" y="${F-8}" width="9" height="14" rx="4.5" fill="${pc}" ${thin}/>`;
   }
   if(has('crown')){
-    top += `<path d="M39 ${T+1} l-2 -12 l7 6 l6 -9 l6 9 l7 -6 l-2 12 z" fill="#FFD84D" ${thin}/>
-            <circle cx="50" cy="${T-5}" r="1.6" fill="#FF6F91"/>`;
+    top += `<path d="M39 ${T+1} l-2 -12 l7 6 l6 -9 l6 9 l7 -6 l-2 12 z" fill="${ball('#FFD84D','#E0A000')}" ${thin}/>
+            <circle cx="50" cy="${T-5}" r="1.7" fill="${ball('#FF6F91')}"/>`;
   }
 
   /* 스페셜: 반짝이 */
   if(c.sparkle){
-    const sp = (x,y,r) => `<path d="M${x} ${y-r} Q${x} ${y} ${x+r} ${y} Q${x} ${y} ${x} ${y+r} Q${x} ${y} ${x-r} ${y} Q${x} ${y} ${x} ${y-r} Z" fill="#FFD84D" stroke="#E0A800" stroke-width=".8"/>`;
+    const sp = (x,y,r) => `<path d="M${x} ${y-r} Q${x} ${y} ${x+r} ${y} Q${x} ${y} ${x} ${y+r} Q${x} ${y} ${x-r} ${y} Q${x} ${y} ${x} ${y-r} Z" fill="${ball('#FFE27A','#F2B200')}"/>`;
     fx += sp(13,24,6) + sp(88,34,5) + sp(86,84,4);
   }
 
   return `<svg viewBox="0 0 100 106" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(c.n)}">
-    ${back}${body}${deco}${face}${front}${top}${fx}
+    <defs>${defs}</defs>${back}${body}${deco}${face}${front}${top}${fx}
   </svg>`;
 }
 function avatarHtml(a){
