@@ -257,8 +257,8 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text(hits())
 $('down').onclick=async()=>{try{await dl.save({filename:`diary-${dstr(new Date())}.md`,data:text(hits())})}catch{say('파일로 저장하지 않았어요.')}};
 addEventListener('hashchange',route);setInterval(when,30000);
 const norm=(id,d)=>({...d,id,title:d.title||'',body:d.body||'',time:d.time||'00:00',moods:d.moods||[],themes:d.themes||[]});
-// claude.ai 밖(깃허브 페이지, 로컬)에서는 서버 없이 이 브라우저에만 저장한다
-const LOCAL=!window.claude&&(location.protocol==='file:'||/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname));
+// claude.ai 밖(깃허브 페이지, Vercel, 로컬)에서는 서버 없이 이 브라우저에만 저장한다
+const LOCAL=!window.claude&&!/claude/.test(location.hostname);
 function localStore(){const K='loop-diary-records',read=()=>JSON.parse(localStorage.getItem(K)||'{}');let cb;
  const fire=()=>cb({docs:Object.entries(read()).map(([id,d])=>({id,data:()=>d})),metadata:{fromCache:false}});
  const change=fn=>{const o=read();fn(o);localStorage.setItem(K,JSON.stringify(o));fire()};
